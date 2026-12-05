@@ -315,7 +315,7 @@ New York rangers	Banc	ATT	Rautiainen Benjamin	TPB	21	1
 New York rangers	Banc	ATT	Roy Joshua	UTH	23	1
 New York rangers	Banc	ATT	Ruohonen Heikki	PHI	20	2
 New York rangers	Banc	ATT	Ryabkin Ivan	CAR	19	1
-New York rangers	Banc	ATT	Savoie Matthew	EDM	23	1
+New York rangers	Banc	ATT	Savoie Matt	EDM	23	1
 New York rangers	Banc	ATT	Sawyer Logan	MTL	19	1
 New York rangers	Banc	ATT	Schaefer Reid	NSH	23	2
 New York rangers	Banc	ATT	Squires Cameron	NJ	21	2
@@ -358,7 +358,7 @@ New York rangers	Banc	GARD	Ravensbergen Josh	SJ	20	0
 New York rangers	Banc	GARD	Samsonov Ilya	SJ	30	2
 New York rangers	Banc	GARD	Schmid Akira	FLA	26	2
 New York rangers	Banc	GARD	Stauber Jaxson	UTH	27	2
-Ucka Mockba	Partant	ATT	Boldy Matthew	MIN	25	2
+Ucka Mockba	Partant	ATT	Boldy Matt	MIN	25	2
 Ucka Mockba	Partant	ATT	Carlsson Leo	ANA	21	2
 Ucka Mockba	Partant	ATT	Evangelista Luke	NJ	25	2
 Ucka Mockba	Partant	ATT	Hagel Brandon	TPB	28	1
@@ -505,14 +505,14 @@ Philadelphia Flyers	Partant	ATT	Raymond Lucas	DET	24	2
 Philadelphia Flyers	Partant	ATT	Schenn Brayden	NYI	35	1
 Philadelphia Flyers	Partant	ATT	Shabanov Maxim	MIN	26	0
 Philadelphia Flyers	Partant	ATT	Zegras Trevor	PHI	25	2
-Philadelphia Flyers	Partant	DEF	Borgen William	BOS	30	2
+Philadelphia Flyers	Partant	DEF	Borgen Will	BOS	30	2
 Philadelphia Flyers	Partant	DEF	Evans Ryker	SEA	25	2
 Philadelphia Flyers	Partant	DEF	Ferraro Mario	WIN	28	2
 Philadelphia Flyers	Partant	DEF	Hutson Cole	WSH	20	2
 Philadelphia Flyers	Partant	DEF	Kulak Brett	COL	32	2
 Philadelphia Flyers	Partant	DEF	Parekh Zayne	CGY	21	1
 Philadelphia Flyers	Partant	DEF	Willander Tom	VAN	22	1
-Philadelphia Flyers	Partant	GARD	Daccord Joel	SEA	30	0
+Philadelphia Flyers	Partant	GARD	Daccord Joey	SEA	30	0
 Philadelphia Flyers	Partant	GARD	Fowler Jacob	MTL	22	2
 Philadelphia Flyers	Partant	GARD	Skinner Stuart	WIN	28	0
 Philadelphia Flyers	Banc	ATT	Armia Joel	LA	32	2
@@ -550,7 +550,7 @@ Philadelphia Flyers	Banc	ATT	Lafferty Sam	FLA	31	2
 Philadelphia Flyers	Banc	ATT	Lewandowski David	EDM	19	2
 Philadelphia Flyers	Banc	ATT	McMann Bobby	SEA	30	2
 Philadelphia Flyers	Banc	ATT	Mesar Filip	MTL	23	2
-Philadelphia Flyers	Banc	ATT	Mooney LJ John	MTL	19	1
+Philadelphia Flyers	Banc	ATT	Mooney John	MTL	19	1
 Philadelphia Flyers	Banc	ATT	Mustard John	CHI	20	0
 Philadelphia Flyers	Banc	ATT	Nansi Harry	TOR	19	0
 Philadelphia Flyers	Banc	ATT	Noesen Stefan	NJ	33	0
@@ -716,7 +716,7 @@ Buffalo Sabres	Banc	DEF	Kurtz Jayden	ANA	19	0
 Buffalo Sabres	Banc	DEF	Kyrou Christian	OTT	23	0
 Buffalo Sabres	Banc	DEF	Mailloux Logan	STL	23	2
 Buffalo Sabres	Banc	DEF	Mews Henry	CGY	20	2
-Buffalo Sabres	Banc	DEF	Moser Janis Jérome	TPB	26	2
+Buffalo Sabres	Banc	DEF	Moser J.J.	TPB	26	2
 Buffalo Sabres	Banc	DEF	Mrtka Radim	BUF	19	0
 Buffalo Sabres	Banc	DEF	Pickford Bryce	MTL	20	0
 Buffalo Sabres	Banc	DEF	Salomonsson Elias	WIN	22	2
@@ -749,7 +749,7 @@ Seattle Kraken	Partant	ATT	Evans Jake	MTL	30	2
 Seattle Kraken	Partant	ATT	Geekie Conor	TPB	22	1
 Seattle Kraken	Partant	ATT	Guenther Dylan	UTH	23	1
 Seattle Kraken	Partant	ATT	Holloway Dylan	STL	25	2
-Seattle Kraken	Partant	ATT	Killorn Alexander	ANA 	37	2
+Seattle Kraken	Partant	ATT	Killorn Alex	ANA 	37	2
 Seattle Kraken	Partant	ATT	Mercer Dawson	WIN	25	0
 Seattle Kraken	Partant	ATT	Michkov Matvei	PHI	22	1
 Seattle Kraken	Partant	ATT	Nazar Frank	CHI	23	1
@@ -777,7 +777,7 @@ Seattle Kraken	Banc	ATT	Beaudoin Cole	NYR	20	2
 Seattle Kraken	Banc	ATT	Blais Alexandre	ANA	21	2
 Seattle Kraken	Banc	ATT	Brindley Gavin	COL	22	2
 Seattle Kraken	Banc	ATT	Chytil Filip	VAN	27	0
-Seattle Kraken	Banc	ATT	Compher J.T	DET	31	1
+Seattle Kraken	Banc	ATT	Compher J.T.	DET	31	1
 Seattle Kraken	Banc	ATT	Denezhkin Maxim	EDM	26	2
 Seattle Kraken	Banc	ATT	Desnoyers Caleb	UTH	19	2
 Seattle Kraken	Banc	ATT	Dower Nilsson Noah	DET	21	2
@@ -975,10 +975,10 @@ Chicago Black Hawks	Banc	GARD	Denault Louis-Antoine	FLA	20	2
 Chicago Black Hawks	Banc	GARD	Gidlof Marcus	STL	21	1
 Chicago Black Hawks	Banc	GARD	Hart Carter	VGK	28	0
 Chicago Black Hawks	Banc	GARD	Johansson Jonas	OTT	30	2
-Chicago Black Hawks	Banc	GARD	Kokko Niklas	SEA	22	2
+Chicago Black Hawks	Banc	GARD	Kokko Nikke	SEA	22	2
 Chicago Black Hawks	Banc	GARD	Korpisalo Joonas	NYR	31	2
 Chicago Black Hawks	Banc	GARD	Lacelle William		19	0
-Chicago Black Hawks	Banc	GARD	Luukkonen U-K	BUF	27	2
+Chicago Black Hawks	Banc	GARD	Luukkonen Ukko-Pekka	BUF	27	2
 Chicago Black Hawks	Banc	GARD	Rittich David	NJ	33	1
 Chicago Black Hawks	Banc	GARD	Sergeev Arseni	CGY	24	0
 Chicago Black Hawks	Banc	GARD	Snell Parker	CLB	18	0
@@ -1000,7 +1000,7 @@ Vegas Golden Knight	Partant	ATT	McKenna Gavin	TOR	19	0
 Vegas Golden Knight	Partant	ATT	Moore Oliver	CHI	22	1
 Vegas Golden Knight	Partant	ATT	Novak Tommy	PIT	29	1
 Vegas Golden Knight	Partant	ATT	Palmieri Kyle	NYI	35	1
-Vegas Golden Knight	Partant	ATT	Paul Nicolas	TOR	31	2
+Vegas Golden Knight	Partant	ATT	Paul Nick	TOR	31	2
 Vegas Golden Knight	Partant	ATT	Perreault Gabe	NYR	21	2
 Vegas Golden Knight	Partant	ATT	Samoskevich Mackie	SEA	24	1
 Vegas Golden Knight	Partant	ATT	Slafkovsky Juraj	MTL	22	1
@@ -1021,7 +1021,7 @@ Vegas Golden Knight	Banc	ATT	Boisvert Sacha	CHI	20	1
 Vegas Golden Knight	Banc	ATT	Bordeleau Thomas		25	0
 Vegas Golden Knight	Banc	ATT	Brisson Brendan	TOR	25	1
 Vegas Golden Knight	Banc	ATT	Carbonneau Justin	STL	20	2
-Ucka Mockba	Banc	ATT	Barzal Matthew	NYI	29	1
+Ucka Mockba	Banc	ATT	Barzal Mathew	NYI	29	1
 Vegas Golden Knight	Banc	ATT	Curran Maxmilian	CGY	20	2
 Vegas Golden Knight	Banc	ATT	Eiserman Cole	NYI	20	1
 Vegas Golden Knight	Banc	ATT	Finley Quinn	NYI	22	2
@@ -1092,7 +1092,7 @@ Vegas Golden Knight	Banc	GARD	Clara Damian	ANA	22	2
 Vegas Golden Knight	Banc	GARD	Commesso Drew	CHI	24	2
 Vegas Golden Knight	Banc	GARD	George Carter	LA	20	2
 Vegas Golden Knight	Banc	GARD	Guimond Rudy	DET	21	2
-Vegas Golden Knight	Banc	GARD	Lalonde Nola	CLB	22	2
+Vegas Golden Knight	Banc	GARD	Lalonde Nolan	CLB	22	2
 Vegas Golden Knight	Banc	GARD	Larys Jan		19	0
 Vegas Golden Knight	Banc	GARD	Lyon Alex	BUF	31	2
 Vegas Golden Knight	Banc	GARD	Murashov Sergei	PIT	22	1
@@ -1106,7 +1106,7 @@ Vegas Golden Knight	Banc	GARD	Trejbal Tobias	CGY	19	0
 St-Louis Blues	Partant	ATT	Aho Sebastian	CAR	29	1
 St-Louis Blues	Partant	ATT	Barbashev Ivan	VGK	31	1
 St-Louis Blues	Partant	ATT	Berggren Jonatan	STL	26	2
-St-Louis Blues	Partant	ATT	Crosby Sydney	PIT	39	0
+St-Louis Blues	Partant	ATT	Crosby Sidney	PIT	39	0
 St-Louis Blues	Partant	ATT	DeBrincat Alex	DET	29	1
 St-Louis Blues	Partant	ATT	Ehlers Nikolaj	CAR	31	1
 St-Louis Blues	Partant	ATT	Granlund Mikael	ANA	35	0
@@ -1125,14 +1125,14 @@ St-Louis Blues	Partant	ATT	Rantanen Mikko	DAL	30	1
 St-Louis Blues	Partant	ATT	Stamkos Steven	NSH	37	0
 St-Louis Blues	Partant	ATT	Tavares John	TOR	36	2
 St-Louis Blues	Partant	ATT	Thompson Tage	BUF	29	2
-St-Louis Blues	Partant	ATT	Trocheck Vince	UTH	33	1
-St-Louis Blues	Partant	ATT	Wilson Thomas	WSH	32	2
+St-Louis Blues	Partant	ATT	Trocheck Vincent	UTH	33	1
+St-Louis Blues	Partant	ATT	Wilson Tom	WSH	32	2
 St-Louis Blues	Partant	ATT	Zibanejad Mika	NYR	33	1
 St-Louis Blues	Partant	DEF	Andersson Rasmus	VGK	30	2
 St-Louis Blues	Partant	DEF	Chychrun Jakob	WSH	28	2
 St-Louis Blues	Partant	DEF	Faulk Justin	DET	34	1
 St-Louis Blues	Partant	DEF	Josi Roman	NSH	36	1
-St-Louis Blues	Partant	DEF	Letang Khris	PIT	39	1
+St-Louis Blues	Partant	DEF	Letang Kris	PIT	39	1
 St-Louis Blues	Partant	DEF	Orlov Dmitry	SJ	35	1
 St-Louis Blues	Partant	DEF	Raddysh Darren	TOR	30	1
 St-Louis Blues	Partant	DEF	Rielly Morgan	TOR	32	1
@@ -1146,7 +1146,7 @@ St-Louis Blues	Partant	GARD	Wedgewood Scott	COL	34	2
 St-Louis Blues	Banc	ATT	Ali Brennan	DET	23	2
 St-Louis Blues	Banc	ATT	Alriksson Vilmer	VAN	22	2
 St-Louis Blues	Banc	ATT	Back Oskar	DAL	26	2
-St-Louis Blues	Banc	ATT	Backlund Mikail	CGY	37	2
+St-Louis Blues	Banc	ATT	Backlund Mikael	CGY	37	2
 St-Louis Blues	Banc	ATT	Berzkalns Rudolfs	EDM	18	0
 St-Louis Blues	Banc	ATT	Biro Brandon		27	2
 St-Louis Blues	Banc	ATT	Bourque Louis-Felix	OTT	18	0
@@ -1184,7 +1184,7 @@ St-Louis Blues	Banc	ATT	Pearson Tanner		34	2
 St-Louis Blues	Banc	ATT	Poehling Ryan	ANA	27	2
 St-Louis Blues	Banc	ATT	Quillan Jacob	VAN	23	2
 St-Louis Blues	Banc	ATT	Reeder James	LA	21	2
-St-Louis Blues	Banc	ATT	Rust Brian	PIT	34	2
+St-Louis Blues	Banc	ATT	Rust Bryan	PIT	34	2
 St-Louis Blues	Banc	ATT	Sawchyn Lukas		19	0
 St-Louis Blues	Banc	ATT	Shaugabay Jayson	TPB	21	2
 St-Louis Blues	Banc	ATT	Smilanic Ty	MTL	25	2
@@ -1196,9 +1196,9 @@ St-Louis Blues	Banc	ATT	Tsyplakov Maxim	CGY	28	2
 St-Louis Blues	Banc	ATT	Tufte Riley	NJ	28	2
 St-Louis Blues	Banc	ATT	Vaisanen Kalle	BOS	24	2
 St-Louis Blues	Banc	ATT	Vandenberg Thomas	LA	18	0
-St-Louis Blues	Banc	ATT	Wennberg Alex	SJ	32	1
-St-Louis Blues	Banc	ATT	Zuccarello Matts	LA	39	1
-St-Louis Blues	Banc	DEF	Alexeyev Alex		27	2
+St-Louis Blues	Banc	ATT	Wennberg Alexander	SJ	32	1
+St-Louis Blues	Banc	ATT	Zuccarello Mats	LA	39	1
+St-Louis Blues	Banc	DEF	Alexeyev Alexander		27	2
 St-Louis Blues	Banc	DEF	Coughlin Luke	FLA	21	2
 St-Louis Blues	Banc	DEF	Fensore Domenick	COL	25	2
 St-Louis Blues	Banc	DEF	Floris Jakub	NSH	19	0
@@ -1207,7 +1207,7 @@ St-Louis Blues	Banc	DEF	George Isaiah	NYI	22	2
 St-Louis Blues	Banc	DEF	Jokiharju Henri	BOS	27	0
 St-Louis Blues	Banc	DEF	Kovacevic Johnathan	NJ	29	2
 St-Louis Blues	Banc	DEF	Leddy Nick	SJ	35	2
-St-Louis Blues	Banc	DEF	Maattaa Olli	MIN	32	0
+St-Louis Blues	Banc	DEF	Maatta Olli	MIN	32	0
 St-Louis Blues	Banc	DEF	Matheson Mike	MTL	33	1
 St-Louis Blues	Banc	DEF	Morrison Charlie	NYR	19	0
 St-Louis Blues	Banc	DEF	Pantelas Giorgos	LA	18	0
@@ -1215,8 +1215,8 @@ St-Louis Blues	Banc	DEF	Price Caden	SEA	21	2
 St-Louis Blues	Banc	DEF	Salin Otto	LA	22	2
 St-Louis Blues	Banc	DEF	Schairer Luke	STL	19	0
 St-Louis Blues	Banc	DEF	Tremblay Louis Alex		19	2
-St-Louis Blues	Banc	DEF	Vanriemsdyk Trevor	PIT	35	2
-St-Louis Blues	Banc	DEF	Zub Artyom	OTT	31	0
+St-Louis Blues	Banc	DEF	Van Riemsdyk Trevor	PIT	35	2
+St-Louis Blues	Banc	DEF	Zub Artem	OTT	31	0
 St-Louis Blues	Banc	GARD	Alnefelt Hugo	TPB	25	2
 St-Louis Blues	Banc	GARD	Annunen Justus	NSH	26	0
 St-Louis Blues	Banc	GARD	Brennan Tyler		23	2
@@ -1267,7 +1267,7 @@ Dallas Stars	Partant	DEF	McAvoy Charlie	BOS	29	0
 Dallas Stars	Partant	DEF	Montour Brandon	SEA	32	0
 Dallas Stars	Partant	DEF	Severson Damon	CLB	32	2
 Dallas Stars	Partant	DEF	McNabb Brayden	VGK	35	2
-Dallas Stars	Partant	GARD	Blackwood Mack	COL	30	0
+Dallas Stars	Partant	GARD	Blackwood Mackenzie	COL	30	0
 Dallas Stars	Partant	GARD	Gibson John	DET	33	1
 Dallas Stars	Partant	GARD	Thompson Logan	WSH	29	2
 Dallas Stars	Partant	GARD	Ullmark Linus	OTT	33	1
@@ -1275,7 +1275,7 @@ Dallas Stars	Banc	ATT	Abruzzese Nicholas	TPB	27	2
 Dallas Stars	Banc	ATT	Acciari Noel	PHI	35	2
 Dallas Stars	Banc	ATT	Anderson Joey	WSH	28	2
 Dallas Stars	Banc	ATT	Bankier Caedan	MIN	23	2
-Dallas Stars	Banc	ATT	Blueger Teodors	TOR	32	2
+Dallas Stars	Banc	ATT	Blueger Teddy	TOR	32	2
 Dallas Stars	Banc	ATT	Burakovsky Andre	OTT	32	0
 Dallas Stars	Banc	ATT	Burrows Hagen	TPB	21	2
 Dallas Stars	Banc	ATT	Dean Zachary	STL	24	0
@@ -1317,7 +1317,7 @@ Dallas Stars	Banc	ATT	Palat Ondrej	NYI	35	2
 Dallas Stars	Banc	ATT	Rasmussen Michael	DET	27	2
 Dallas Stars	Banc	ATT	Rohrer Vinzenz	MTL	22	0
 Dallas Stars	Banc	ATT	Schafer Maxim	WSH	19	0
-Dallas Stars	Banc	ATT	Sharangovich Egor	CGY	26	2
+Dallas Stars	Banc	ATT	Sharangovich Yegor	CGY	26	2
 Dallas Stars	Banc	ATT	Soderblom Elmer	PIT	25	0
 Dallas Stars	Banc	ATT	Sourdif Justin	WSH	24	2
 Dallas Stars	Banc	ATT	Spence Malcolm	NYR	20	2
