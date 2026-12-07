@@ -422,21 +422,21 @@
                 },
                 {
                     "No": 10,
+                    "Joueurs": "Parayko Colton",
+                    "T": "STL",
+                    "A": 33,
+                    "EXP": 2,
+                    "PJ": 28,
+                    "Pts": 10
+                },
+                {
+                    "No": 11,
                     "Joueurs": "Zadorov Nikita",
                     "T": "BOS",
                     "A": 31,
                     "EXP": 2,
                     "PJ": 27,
                     "Pts": 9
-                },
-                {
-                    "No": 11,
-                    "Joueurs": "Dumoulin Brian",
-                    "T": "LAK",
-                    "A": 35,
-                    "EXP": 2,
-                    "PJ": 27,
-                    "Pts": 8
                 }
             ],
             "gard": [
@@ -959,12 +959,12 @@
             "banc_def": [
                 {
                     "No": 1,
-                    "Joueurs": "Parayko Colton",
-                    "T": "STL",
-                    "A": 33,
+                    "Joueurs": "Dumoulin Brian",
+                    "T": "LAK",
+                    "A": 35,
                     "EXP": 2,
-                    "PJ": 28,
-                    "Pts": 10
+                    "PJ": 27,
+                    "Pts": 8
                 },
                 {
                     "No": 2,
