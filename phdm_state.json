@@ -17,8 +17,8 @@
         "bowen byram": "IR_OUT",
         "patrick kane": "IR_OUT",
         "connor bedard": "IR_OUT",
+        "fedor svechkov": "DTD",
         "josh manson": "IR_OUT",
-        "fedor svechkov": "IR_OUT",
         "zachary l heureux": "IR_OUT",
         "mackenzie blackwood": "IR_OUT",
         "nathan mackinnon": "IR_OUT",
@@ -51,7 +51,6 @@
         "jesper bratt": "IR_OUT",
         "johnathan kovacevic": "IR_OUT",
         "ryan pulock": "DTD",
-        "logan stanley": "DTD",
         "anthony duclair": "IR_OUT",
         "kyle palmieri": "IR_OUT",
         "mika zibanejad": "IR_OUT",
@@ -61,14 +60,14 @@
         "alberts smits": "IR_OUT",
         "aidan thompson": "IR_OUT",
         "adam sykora": "IR_OUT",
-        "artem zub": "IR_OUT",
+        "artem zub": "DTD",
         "warren foegele": "IR_OUT",
         "william eklund": "IR_OUT",
         "porter martone": "DTD",
         "dan vladar": "IR_OUT",
         "elmer soderblom": "IR_OUT",
         "egor chinakhov": "IR_OUT",
-        "mason marchment": "IR_OUT",
+        "mason marchment": "DTD",
         "igor chernyshov": "IR_OUT",
         "quentin musty": "IR_OUT",
         "kyle keyser": "IR_OUT",
@@ -109,9 +108,9 @@
         "mackenzie maceachern": "IR_OUT",
         "jakob chychrun": "IR_OUT",
         "jordan kyrou": "IR_OUT",
-        "alex iafallo": "IR_OUT"
+        "alex iafallo": "DTD"
     },
-    "injury_msg_banner": "108 blessés",
+    "injury_msg_banner": "107 blessés",
     "rosters": {
         "dal": {
             "att": [
