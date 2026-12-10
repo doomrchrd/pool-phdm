@@ -15151,7 +15151,7 @@
                     "Pts": 18
                 },
                 {
-                    "No": 12,
+                    "No": 10,
                     "Joueurs": "Misa Michael",
                     "T": "SJS",
                     "A": 19,
@@ -15160,7 +15160,7 @@
                     "Pts": 17
                 },
                 {
-                    "No": 10,
+                    "No": 11,
                     "Joueurs": "Kartye Tye",
                     "T": "NYR",
                     "A": 25,
@@ -15169,7 +15169,7 @@
                     "Pts": 17
                 },
                 {
-                    "No": 11,
+                    "No": 12,
                     "Joueurs": "Rakell Rickard",
                     "T": "PIT",
                     "A": 33,
@@ -15215,6 +15215,15 @@
                 },
                 {
                     "No": 17,
+                    "Joueurs": "Byfield Quinton",
+                    "T": "LAK",
+                    "A": 24,
+                    "EXP": 2,
+                    "PJ": 26,
+                    "Pts": 14
+                },
+                {
+                    "No": 18,
                     "Joueurs": "Lowry Adam",
                     "T": "WPG",
                     "A": 33,
@@ -15223,7 +15232,7 @@
                     "Pts": 13
                 },
                 {
-                    "No": 18,
+                    "No": 19,
                     "Joueurs": "Wood Matthew",
                     "T": "NSH,SEA",
                     "A": 21,
@@ -15232,22 +15241,13 @@
                     "Pts": 13
                 },
                 {
-                    "No": 19,
+                    "No": 20,
                     "Joueurs": "Fantilli Adam",
                     "T": "CBJ",
                     "A": 22,
                     "EXP": 0,
                     "PJ": 28,
                     "Pts": 13
-                },
-                {
-                    "No": 20,
-                    "Joueurs": "Hoglander Nils",
-                    "T": "NSH",
-                    "A": 25,
-                    "EXP": 2,
-                    "PJ": 31,
-                    "Pts": 12
                 }
             ],
             "def": [
@@ -15337,15 +15337,6 @@
             ],
             "banc_att": [
                 {
-                    "No": 6,
-                    "Joueurs": "Byfield Quinton",
-                    "T": "LAK",
-                    "A": 24,
-                    "EXP": 2,
-                    "PJ": 26,
-                    "Pts": 14
-                },
-                {
                     "No": 1,
                     "Joueurs": "Brandsegg-Nygard Michael",
                     "T": "DET",
@@ -15356,6 +15347,15 @@
                 },
                 {
                     "No": 2,
+                    "Joueurs": "Hoglander Nils",
+                    "T": "NSH",
+                    "A": 25,
+                    "EXP": 2,
+                    "PJ": 31,
+                    "Pts": 12
+                },
+                {
+                    "No": 3,
                     "Joueurs": "Haula Erik",
                     "T": "LAK",
                     "A": 35,
@@ -15364,7 +15364,7 @@
                     "Pts": 12
                 },
                 {
-                    "No": 3,
+                    "No": 4,
                     "Joueurs": "Couturier Sean",
                     "T": "PHI",
                     "A": 34,
@@ -15373,7 +15373,7 @@
                     "Pts": 11
                 },
                 {
-                    "No": 4,
+                    "No": 5,
                     "Joueurs": "Eller Lars",
                     "T": "FLA",
                     "A": 37,
@@ -15382,7 +15382,7 @@
                     "Pts": 11
                 },
                 {
-                    "No": 5,
+                    "No": 6,
                     "Joueurs": "Armia Joel",
                     "T": "LAK",
                     "A": 33,
