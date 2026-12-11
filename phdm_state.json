@@ -24505,20 +24505,20 @@
                 },
                 {
                     "No": 8,
+                    "Joueurs": "Morrissey Josh",
+                    "T": "WPG",
+                    "A": 31,
+                    "EXP": 1,
+                    "PJ": 19,
+                    "Pts": 13
+                },
+                {
+                    "No": 9,
                     "Joueurs": "Sanheim Travis",
                     "T": "PHI",
                     "A": 30,
                     "EXP": 2,
                     "PJ": 33,
-                    "Pts": 12
-                },
-                {
-                    "No": 9,
-                    "Joueurs": "Trouba Jacob",
-                    "T": "SJS",
-                    "A": 32,
-                    "EXP": 2,
-                    "PJ": 31,
                     "Pts": 12
                 }
             ],
@@ -25078,15 +25078,15 @@
             "banc_def": [
                 {
                     "No": 1,
-                    "Joueurs": "Morrissey Josh",
-                    "T": "WPG",
-                    "A": 31,
-                    "EXP": 1,
-                    "PJ": 19,
-                    "Pts": 13
+                    "Joueurs": "Trouba Jacob",
+                    "T": "SJS",
+                    "A": 32,
+                    "EXP": 2,
+                    "PJ": 31,
+                    "Pts": 12
                 },
                 {
-                    "No": 4,
+                    "No": 2,
                     "Joueurs": "Solberg Stian",
                     "T": "ANA",
                     "A": 20,
@@ -25095,7 +25095,7 @@
                     "Pts": 11
                 },
                 {
-                    "No": 2,
+                    "No": 3,
                     "Joueurs": "Shea Ryan",
                     "T": "EDM",
                     "A": 29,
@@ -25104,7 +25104,7 @@
                     "Pts": 10
                 },
                 {
-                    "No": 3,
+                    "No": 4,
                     "Joueurs": "DeAngelo Tony",
                     "T": "NYI",
                     "A": 31,
@@ -25140,7 +25140,7 @@
                     "Pts": 7
                 },
                 {
-                    "No": 9,
+                    "No": 8,
                     "Joueurs": "Kuznetsov Yan",
                     "T": "CGY",
                     "A": 24,
@@ -25149,7 +25149,7 @@
                     "Pts": 6
                 },
                 {
-                    "No": 8,
+                    "No": 9,
                     "Joueurs": "Wallinder William",
                     "T": "DET",
                     "A": 24,
@@ -25158,7 +25158,7 @@
                     "Pts": 6
                 },
                 {
-                    "No": 11,
+                    "No": 10,
                     "Joueurs": "Larsson Adam",
                     "T": "SEA",
                     "A": 34,
@@ -25167,7 +25167,7 @@
                     "Pts": 4
                 },
                 {
-                    "No": 10,
+                    "No": 11,
                     "Joueurs": "Pulock Ryan",
                     "T": "NYI",
                     "A": 32,
