@@ -12467,7 +12467,7 @@
                     "Pts": 11
                 },
                 {
-                    "No": 5,
+                    "No": 4,
                     "Joueurs": "Zellweger Olen",
                     "T": "BUF",
                     "A": 23,
@@ -12476,7 +12476,7 @@
                     "Pts": 10
                 },
                 {
-                    "No": 4,
+                    "No": 5,
                     "Joueurs": "Miller K'Andre",
                     "T": "CAR",
                     "A": 26,
@@ -12504,18 +12504,18 @@
                 },
                 {
                     "No": 8,
-                    "Joueurs": "McCabe Jake",
-                    "T": "TOR",
-                    "A": 33,
-                    "EXP": 2,
+                    "Joueurs": "Dickinson Sam",
+                    "T": "SJS",
+                    "A": 20,
+                    "EXP": 1,
                     "PJ": 32,
-                    "Pts": 7
+                    "Pts": 8
                 },
                 {
                     "No": 9,
-                    "Joueurs": "Pettersson Marcus",
-                    "T": "NYR",
-                    "A": 30,
+                    "Joueurs": "McCabe Jake",
+                    "T": "TOR",
+                    "A": 33,
                     "EXP": 2,
                     "PJ": 32,
                     "Pts": 7
@@ -13068,15 +13068,15 @@
             "banc_def": [
                 {
                     "No": 1,
-                    "Joueurs": "Dickinson Sam",
-                    "T": "SJS",
-                    "A": 20,
-                    "EXP": 1,
+                    "Joueurs": "Pettersson Marcus",
+                    "T": "NYR",
+                    "A": 30,
+                    "EXP": 2,
                     "PJ": 32,
-                    "Pts": 8
+                    "Pts": 7
                 },
                 {
-                    "No": 3,
+                    "No": 2,
                     "Joueurs": "Salomonsson Elias",
                     "T": "WPG",
                     "A": 22,
@@ -13085,7 +13085,7 @@
                     "Pts": 4
                 },
                 {
-                    "No": 2,
+                    "No": 3,
                     "Joueurs": "Johansson Albert",
                     "T": "DET",
                     "A": 25,
@@ -24493,6 +24493,15 @@
                 },
                 {
                     "No": 7,
+                    "Joueurs": "Trouba Jacob",
+                    "T": "SJS",
+                    "A": 32,
+                    "EXP": 2,
+                    "PJ": 32,
+                    "Pts": 14
+                },
+                {
+                    "No": 8,
                     "Joueurs": "Skjei Brady",
                     "T": "NSH",
                     "A": 32,
@@ -24501,22 +24510,13 @@
                     "Pts": 13
                 },
                 {
-                    "No": 8,
+                    "No": 9,
                     "Joueurs": "Morrissey Josh",
                     "T": "WPG",
                     "A": 31,
                     "EXP": 1,
                     "PJ": 19,
                     "Pts": 13
-                },
-                {
-                    "No": 9,
-                    "Joueurs": "Sanheim Travis",
-                    "T": "PHI",
-                    "A": 30,
-                    "EXP": 2,
-                    "PJ": 34,
-                    "Pts": 12
                 }
             ],
             "gard": [
@@ -25075,15 +25075,15 @@
             "banc_def": [
                 {
                     "No": 1,
-                    "Joueurs": "Trouba Jacob",
-                    "T": "SJS",
-                    "A": 32,
+                    "Joueurs": "Sanheim Travis",
+                    "T": "PHI",
+                    "A": 30,
                     "EXP": 2,
-                    "PJ": 32,
-                    "Pts": 14
+                    "PJ": 34,
+                    "Pts": 12
                 },
                 {
-                    "No": 5,
+                    "No": 2,
                     "Joueurs": "Gavrikov Vladislav",
                     "T": "NYR",
                     "A": 31,
@@ -25092,7 +25092,7 @@
                     "Pts": 11
                 },
                 {
-                    "No": 2,
+                    "No": 3,
                     "Joueurs": "Solberg Stian",
                     "T": "ANA",
                     "A": 20,
@@ -25101,7 +25101,7 @@
                     "Pts": 11
                 },
                 {
-                    "No": 3,
+                    "No": 4,
                     "Joueurs": "Shea Ryan",
                     "T": "EDM",
                     "A": 29,
@@ -25110,7 +25110,7 @@
                     "Pts": 10
                 },
                 {
-                    "No": 4,
+                    "No": 5,
                     "Joueurs": "DeAngelo Tony",
                     "T": "NYI",
                     "A": 31,
@@ -25128,7 +25128,7 @@
                     "Pts": 8
                 },
                 {
-                    "No": 9,
+                    "No": 7,
                     "Joueurs": "Wallinder William",
                     "T": "DET",
                     "A": 24,
@@ -25137,7 +25137,7 @@
                     "Pts": 7
                 },
                 {
-                    "No": 7,
+                    "No": 8,
                     "Joueurs": "Faber Brock",
                     "T": "MIN",
                     "A": 24,
@@ -25146,7 +25146,7 @@
                     "Pts": 7
                 },
                 {
-                    "No": 8,
+                    "No": 9,
                     "Joueurs": "Kuznetsov Yan",
                     "T": "CGY",
                     "A": 24,
