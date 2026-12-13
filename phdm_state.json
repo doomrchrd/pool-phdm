@@ -4,6 +4,7 @@
     "nhl_injuries": {
         "troy terry": "IR_OUT",
         "tim washe": "IR_OUT",
+        "hampus lindholm": "IR_OUT",
         "nikita zadorov": "IR_OUT",
         "david pastrnak": "IR_OUT",
         "elias lindholm": "IR_OUT",
@@ -58,6 +59,8 @@
         "adam sykora": "IR_OUT",
         "warren foegele": "IR_OUT",
         "william eklund": "IR_OUT",
+        "travis konecny": "DTD",
+        "cam york": "DTD",
         "porter martone": "DTD",
         "dan vladar": "IR_OUT",
         "trevor van riemsdyk": "DTD",
@@ -98,7 +101,7 @@
         "alex iafallo": "DTD",
         "dylan demelo": "IR_OUT"
     },
-    "injury_msg_banner": "95 blessés",
+    "injury_msg_banner": "98 blessés",
     "rosters": {
         "dal": {
             "att": [
