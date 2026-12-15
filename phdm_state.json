@@ -18802,7 +18802,7 @@
                     "Pts": 19
                 },
                 {
-                    "No": 8,
+                    "No": 7,
                     "Joueurs": "Lundell Anton",
                     "T": "FLA",
                     "A": 25,
@@ -18811,7 +18811,7 @@
                     "Pts": 18
                 },
                 {
-                    "No": 7,
+                    "No": 8,
                     "Joueurs": "Finnie Emmitt",
                     "T": "DET",
                     "A": 21,
@@ -18929,12 +18929,12 @@
                 },
                 {
                     "No": 21,
-                    "Joueurs": "Lizotte Blake",
-                    "T": "PIT",
-                    "A": 29,
-                    "EXP": 2,
-                    "PJ": 33,
-                    "Pts": 9
+                    "Joueurs": "Sherwood Kiefer",
+                    "T": "SJS",
+                    "A": 31,
+                    "EXP": 1,
+                    "PJ": 29,
+                    "Pts": 10
                 }
             ],
             "def": [
@@ -19024,19 +19024,19 @@
             ],
             "banc_att": [
                 {
-                    "No": 2,
-                    "Joueurs": "Sherwood Kiefer",
-                    "T": "SJS",
-                    "A": 31,
-                    "EXP": 1,
-                    "PJ": 29,
-                    "Pts": 10
-                },
-                {
                     "No": 1,
                     "Joueurs": "Laba Noah",
                     "T": "NYR",
                     "A": 23,
+                    "EXP": 2,
+                    "PJ": 33,
+                    "Pts": 9
+                },
+                {
+                    "No": 2,
+                    "Joueurs": "Lizotte Blake",
+                    "T": "PIT",
+                    "A": 29,
                     "EXP": 2,
                     "PJ": 33,
                     "Pts": 9
