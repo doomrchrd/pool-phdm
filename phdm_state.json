@@ -1,6 +1,6 @@
 {
     "schema_version": 3,
-    "last_official_update_et": "2026-12-20 08:23",
+    "last_official_update_et": "2026-12-20 11:29",
     "nhl_injuries": {
         "jeff malott": "IR_OUT",
         "troy terry": "IR_OUT",
@@ -9,7 +9,7 @@
         "hampus lindholm": "IR_OUT",
         "nikita zadorov": "IR_OUT",
         "elias lindholm": "IR_OUT",
-        "jason zucker": "DTD",
+        "jason zucker": "IR_OUT",
         "mattias samuelsson": "IR_OUT",
         "noah ostlund": "IR_OUT",
         "zayne parekh": "DTD",
@@ -59,6 +59,7 @@
         "aidan thompson": "IR_OUT",
         "william eklund": "IR_OUT",
         "warren foegele": "IR_OUT",
+        "owen tippett": "IR_OUT",
         "dan vladar": "IR_OUT",
         "evgeni malkin": "IR_OUT",
         "rickard rakell": "IR_OUT",
@@ -101,7 +102,7 @@
         "stuart skinner": "DTD",
         "dylan demelo": "IR_OUT"
     },
-    "injury_msg_banner": "98 blessés",
+    "injury_msg_banner": "99 blessés",
     "rosters": {
         "dal": {
             "att": [
@@ -15619,7 +15620,7 @@
                     "No": 32,
                     "Joueurs": "Seminoff Matthew",
                     "T": "DAL",
-                    "A": 23,
+                    "A": 22,
                     "EXP": 0,
                     "PJ": 3,
                     "Pts": 0
