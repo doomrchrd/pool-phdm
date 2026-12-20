@@ -1,11 +1,11 @@
 {
     "schema_version": 3,
-    "last_official_update_et": "2026-12-20 11:29",
+    "last_official_update_et": "2026-12-20 13:11",
     "nhl_injuries": {
         "jeff malott": "IR_OUT",
         "troy terry": "IR_OUT",
         "tim washe": "IR_OUT",
-        "will borgen": "DTD",
+        "will borgen": "IR_OUT",
         "hampus lindholm": "IR_OUT",
         "nikita zadorov": "IR_OUT",
         "elias lindholm": "IR_OUT",
@@ -24,13 +24,12 @@
         "logan o connor": "IR_OUT",
         "nathan mackinnon": "IR_OUT",
         "josh manson": "IR_OUT",
+        "mikko rantanen": "IR_OUT",
         "tyler myers": "DTD",
         "nils lundkvist": "DTD",
-        "mikko rantanen": "DTD",
         "tyler seguin": "IR_OUT",
         "radek faksa": "IR_OUT",
         "matt duchene": "IR_OUT",
-        "lian bichsel": "IR_OUT",
         "nate danielson": "DTD",
         "sam montembeault": "IR_OUT",
         "mason appleton": "IR_OUT",
@@ -67,7 +66,7 @@
         "owen pickering": "IR_OUT",
         "egor chinakhov": "IR_OUT",
         "trevor van riemsdyk": "IR_OUT",
-        "yaroslav askarov": "DTD",
+        "yaroslav askarov": "IR_OUT",
         "igor chernyshov": "IR_OUT",
         "quentin musty": "IR_OUT",
         "mackie samoskevich": "IR_OUT",
@@ -102,7 +101,7 @@
         "stuart skinner": "DTD",
         "dylan demelo": "IR_OUT"
     },
-    "injury_msg_banner": "99 blessés",
+    "injury_msg_banner": "98 blessés",
     "rosters": {
         "dal": {
             "att": [
@@ -197,6 +196,15 @@
                     "Pts": 29
                 },
                 {
+                    "No": 13,
+                    "Joueurs": "Batherson Drake",
+                    "T": "OTT",
+                    "A": 28,
+                    "EXP": 2,
+                    "PJ": 38,
+                    "Pts": 28
+                },
+                {
                     "No": 11,
                     "Joueurs": "Hertl Tomas",
                     "T": "VGK",
@@ -213,15 +221,6 @@
                     "EXP": 2,
                     "PJ": 34,
                     "Pts": 26
-                },
-                {
-                    "No": 13,
-                    "Joueurs": "Batherson Drake",
-                    "T": "OTT",
-                    "A": 28,
-                    "EXP": 2,
-                    "PJ": 37,
-                    "Pts": 25
                 },
                 {
                     "No": 14,
@@ -310,7 +309,7 @@
                     "T": "CHI",
                     "A": 31,
                     "EXP": 2,
-                    "PJ": 31,
+                    "PJ": 32,
                     "Pts": 16
                 },
                 {
@@ -440,8 +439,8 @@
                     "T": "OTT",
                     "A": 33,
                     "EXP": 1,
-                    "PJ": 22,
-                    "Pts": 36
+                    "PJ": 23,
+                    "Pts": 38
                 },
                 {
                     "No": 2,
@@ -473,6 +472,15 @@
             ],
             "banc_att": [
                 {
+                    "No": 2,
+                    "Joueurs": "Greig Ridly",
+                    "T": "OTT",
+                    "A": 24,
+                    "EXP": 2,
+                    "PJ": 34,
+                    "Pts": 12
+                },
+                {
                     "No": 1,
                     "Joueurs": "Anderson Josh",
                     "T": "MTL",
@@ -482,12 +490,12 @@
                     "Pts": 12
                 },
                 {
-                    "No": 2,
-                    "Joueurs": "Greig Ridly",
-                    "T": "OTT",
-                    "A": 24,
+                    "No": 4,
+                    "Joueurs": "Donato Ryan",
+                    "T": "CHI",
+                    "A": 30,
                     "EXP": 2,
-                    "PJ": 33,
+                    "PJ": 36,
                     "Pts": 11
                 },
                 {
@@ -498,15 +506,6 @@
                     "EXP": 2,
                     "PJ": 22,
                     "Pts": 11
-                },
-                {
-                    "No": 4,
-                    "Joueurs": "Donato Ryan",
-                    "T": "CHI",
-                    "A": 30,
-                    "EXP": 2,
-                    "PJ": 35,
-                    "Pts": 10
                 },
                 {
                     "No": 5,
@@ -622,7 +621,7 @@
                     "T": "OTT",
                     "A": 31,
                     "EXP": 0,
-                    "PJ": 18,
+                    "PJ": 19,
                     "Pts": 4
                 },
                 {
@@ -2401,7 +2400,7 @@
                     "T": "OTT",
                     "A": 31,
                     "EXP": 0,
-                    "PJ": 29,
+                    "PJ": 30,
                     "Pts": 10
                 }
             ],
@@ -4411,6 +4410,15 @@
                     "Pts": 12
                 },
                 {
+                    "No": 14,
+                    "Joueurs": "Moore Oliver",
+                    "T": "CHI",
+                    "A": 21,
+                    "EXP": 1,
+                    "PJ": 34,
+                    "Pts": 11
+                },
+                {
                     "No": 13,
                     "Joueurs": "Perreault Gabe",
                     "T": "NYR",
@@ -4418,15 +4426,6 @@
                     "EXP": 2,
                     "PJ": 24,
                     "Pts": 11
-                },
-                {
-                    "No": 14,
-                    "Joueurs": "Moore Oliver",
-                    "T": "CHI",
-                    "A": 21,
-                    "EXP": 1,
-                    "PJ": 33,
-                    "Pts": 10
                 },
                 {
                     "No": 15,
@@ -4526,8 +4525,8 @@
                     "T": "OTT",
                     "A": 25,
                     "EXP": 2,
-                    "PJ": 37,
-                    "Pts": 8
+                    "PJ": 38,
+                    "Pts": 9
                 },
                 {
                     "No": 6,
@@ -4553,7 +4552,7 @@
                     "T": "CHI",
                     "A": 21,
                     "EXP": 2,
-                    "PJ": 34,
+                    "PJ": 35,
                     "Pts": 6
                 }
             ],
@@ -5081,7 +5080,7 @@
                     "T": "CHI",
                     "A": 23,
                     "EXP": 2,
-                    "PJ": 24,
+                    "PJ": 25,
                     "Pts": 4
                 },
                 {
@@ -5236,7 +5235,7 @@
                     "T": "CHI",
                     "A": 24,
                     "EXP": 2,
-                    "PJ": 7,
+                    "PJ": 8,
                     "Pts": 6
                 },
                 {
@@ -7114,8 +7113,8 @@
                     "T": "OTT",
                     "A": 30,
                     "EXP": 2,
-                    "PJ": 37,
-                    "Pts": 23
+                    "PJ": 38,
+                    "Pts": 24
                 },
                 {
                     "No": 10,
@@ -7172,12 +7171,21 @@
                     "Pts": 18
                 },
                 {
+                    "No": 18,
+                    "Joueurs": "Zetterlund Fabian",
+                    "T": "OTT",
+                    "A": 27,
+                    "EXP": 1,
+                    "PJ": 38,
+                    "Pts": 17
+                },
+                {
                     "No": 16,
                     "Joueurs": "Frondell Anton",
                     "T": "CHI",
                     "A": 19,
                     "EXP": 2,
-                    "PJ": 34,
+                    "PJ": 35,
                     "Pts": 17
                 },
                 {
@@ -7188,15 +7196,6 @@
                     "EXP": 2,
                     "PJ": 29,
                     "Pts": 17
-                },
-                {
-                    "No": 18,
-                    "Joueurs": "Zetterlund Fabian",
-                    "T": "OTT",
-                    "A": 27,
-                    "EXP": 1,
-                    "PJ": 37,
-                    "Pts": 16
                 },
                 {
                     "No": 19,
@@ -7233,8 +7232,8 @@
                     "T": "CHI",
                     "A": 22,
                     "EXP": 1,
-                    "PJ": 34,
-                    "Pts": 21
+                    "PJ": 35,
+                    "Pts": 22
                 },
                 {
                     "No": 3,
@@ -7860,7 +7859,7 @@
                     "T": "CHI",
                     "A": 25,
                     "EXP": 2,
-                    "PJ": 35,
+                    "PJ": 36,
                     "Pts": 8
                 },
                 {
@@ -9494,7 +9493,7 @@
                     "T": "CHI",
                     "A": 22,
                     "EXP": 1,
-                    "PJ": 33,
+                    "PJ": 34,
                     "Pts": 20
                 },
                 {
@@ -9801,21 +9800,21 @@
                     "Pts": 5
                 },
                 {
+                    "No": 10,
+                    "Joueurs": "Greenway Jordan",
+                    "T": "CHI",
+                    "A": 29,
+                    "EXP": 2,
+                    "PJ": 28,
+                    "Pts": 4
+                },
+                {
                     "No": 9,
                     "Joueurs": "Ostapchuk Zack",
                     "T": "SJS",
                     "A": 23,
                     "EXP": 2,
                     "PJ": 35,
-                    "Pts": 3
-                },
-                {
-                    "No": 10,
-                    "Joueurs": "Greenway Jordan",
-                    "T": "CHI",
-                    "A": 29,
-                    "EXP": 2,
-                    "PJ": 27,
                     "Pts": 3
                 },
                 {
@@ -12264,7 +12263,7 @@
                     "T": "OTT",
                     "A": 25,
                     "EXP": 2,
-                    "PJ": 37,
+                    "PJ": 38,
                     "Pts": 24
                 },
                 {
@@ -12428,8 +12427,8 @@
                     "T": "OTT",
                     "A": 24,
                     "EXP": 2,
-                    "PJ": 29,
-                    "Pts": 18
+                    "PJ": 30,
+                    "Pts": 19
                 },
                 {
                     "No": 2,
@@ -17598,6 +17597,15 @@
                     "Pts": 43
                 },
                 {
+                    "No": 5,
+                    "Joueurs": "Stutzle Tim",
+                    "T": "OTT",
+                    "A": 24,
+                    "EXP": 2,
+                    "PJ": 38,
+                    "Pts": 43
+                },
+                {
                     "No": 3,
                     "Joueurs": "Robertson Jason",
                     "T": "DAL",
@@ -17614,15 +17622,6 @@
                     "EXP": 2,
                     "PJ": 34,
                     "Pts": 42
-                },
-                {
-                    "No": 5,
-                    "Joueurs": "Stutzle Tim",
-                    "T": "OTT",
-                    "A": 24,
-                    "EXP": 2,
-                    "PJ": 37,
-                    "Pts": 41
                 },
                 {
                     "No": 6,
@@ -17711,7 +17710,7 @@
                     "T": "OTT",
                     "A": 26,
                     "EXP": 1,
-                    "PJ": 37,
+                    "PJ": 38,
                     "Pts": 25
                 },
                 {
@@ -17830,8 +17829,8 @@
                     "T": "OTT",
                     "A": 29,
                     "EXP": 2,
-                    "PJ": 33,
-                    "Pts": 18
+                    "PJ": 34,
+                    "Pts": 19
                 },
                 {
                     "No": 5,
@@ -17857,7 +17856,7 @@
                     "T": "CHI",
                     "A": 24,
                     "EXP": 2,
-                    "PJ": 32,
+                    "PJ": 33,
                     "Pts": 12
                 },
                 {
@@ -18014,7 +18013,7 @@
                     "T": "OTT",
                     "A": 25,
                     "EXP": 2,
-                    "PJ": 14,
+                    "PJ": 15,
                     "Pts": 8
                 },
                 {
@@ -18788,7 +18787,7 @@
                     "T": "CHI",
                     "A": 22,
                     "EXP": 1,
-                    "PJ": 35,
+                    "PJ": 36,
                     "Pts": 25
                 },
                 {
@@ -18878,7 +18877,7 @@
                     "T": "OTT",
                     "A": 24,
                     "EXP": 0,
-                    "PJ": 37,
+                    "PJ": 38,
                     "Pts": 14
                 },
                 {
@@ -19046,8 +19045,8 @@
                     "T": "CHI",
                     "A": 23,
                     "EXP": 1,
-                    "PJ": 32,
-                    "Pts": 8
+                    "PJ": 33,
+                    "Pts": 9
                 },
                 {
                     "No": 4,
@@ -21553,21 +21552,21 @@
                     "Pts": 17
                 },
                 {
+                    "No": 16,
+                    "Joueurs": "Teravainen Teuvo",
+                    "T": "CHI",
+                    "A": 32,
+                    "EXP": 2,
+                    "PJ": 32,
+                    "Pts": 16
+                },
+                {
                     "No": 15,
                     "Joueurs": "Rodrigues Evan",
                     "T": "NJD",
                     "A": 33,
                     "EXP": 1,
                     "PJ": 34,
-                    "Pts": 15
-                },
-                {
-                    "No": 16,
-                    "Joueurs": "Teravainen Teuvo",
-                    "T": "CHI",
-                    "A": 32,
-                    "EXP": 2,
-                    "PJ": 31,
                     "Pts": 15
                 },
                 {
@@ -24397,8 +24396,8 @@
                     "T": "OTT",
                     "A": 38,
                     "EXP": 2,
-                    "PJ": 37,
-                    "Pts": 19
+                    "PJ": 38,
+                    "Pts": 20
                 },
                 {
                     "No": 21,
