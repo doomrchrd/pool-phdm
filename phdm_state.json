@@ -1,6 +1,6 @@
 {
     "schema_version": 3,
-    "last_official_update_et": "2026-12-20 16:56",
+    "last_official_update_et": "2026-12-20 16:57",
     "nhl_injuries": {
         "jeff malott": "IR_OUT",
         "troy terry": "IR_OUT",
@@ -22,7 +22,6 @@
         "mackenzie blackwood": "IR_OUT",
         "trent miner": "IR_OUT",
         "logan o connor": "IR_OUT",
-        "nathan mackinnon": "IR_OUT",
         "josh manson": "IR_OUT",
         "mikko rantanen": "IR_OUT",
         "tyler myers": "DTD",
@@ -97,11 +96,10 @@
         "brett howden": "IR_OUT",
         "boone jenner": "IR_OUT",
         "jakob chychrun": "IR_OUT",
-        "nico daws": "DTD",
-        "stuart skinner": "DTD",
+        "nico daws": "IR_OUT",
         "dylan demelo": "IR_OUT"
     },
-    "injury_msg_banner": "98 blessés",
+    "injury_msg_banner": "96 blessés",
     "rosters": {
         "dal": {
             "att": [
