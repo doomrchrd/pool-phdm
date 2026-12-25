@@ -1,8 +1,8 @@
 {
     "schema_version": 3,
-    "last_official_update_et": "2026-12-23 09:46",
+    "last_official_update_et": "2026-12-25 08:08",
     "nhl_injuries": {
-        "troy terry": "DTD",
+        "troy terry": "IR_OUT",
         "jeff malott": "IR_OUT",
         "tim washe": "IR_OUT",
         "will borgen": "DTD",
@@ -17,7 +17,7 @@
         "zayne parekh": "DTD",
         "brennan othmann": "IR_OUT",
         "kevin bahl": "IR_OUT",
-        "spencer knight": "IR_OUT",
+        "spencer knight": "DTD",
         "patrick kane": "IR_OUT",
         "bowen byram": "IR_OUT",
         "connor bedard": "IR_OUT",
@@ -84,7 +84,6 @@
         "conor geekie": "IR_OUT",
         "chris tanev": "IR_OUT",
         "marshall rifai": "IR_OUT",
-        "cade webber": "IR_OUT",
         "elvis merzlikins": "IR_OUT",
         "william villeneuve": "IR_OUT",
         "michael carcone": "IR_OUT",
@@ -105,7 +104,7 @@
         "tyrel bauer": "IR_OUT",
         "dylan demelo": "IR_OUT"
     },
-    "injury_msg_banner": "102 blessés",
+    "injury_msg_banner": "101 blessés",
     "rosters": {
         "dal": {
             "att": [
@@ -9635,7 +9634,7 @@
                     "A": 29,
                     "EXP": 0,
                     "PJ": 36,
-                    "Pts": 33
+                    "Pts": 34
                 },
                 {
                     "No": 3,
