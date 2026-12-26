@@ -1,6 +1,6 @@
 {
     "schema_version": 3,
-    "last_official_update_et": "2026-12-25 08:08",
+    "last_official_update_et": "2026-12-26 08:13",
     "nhl_injuries": {
         "troy terry": "IR_OUT",
         "jeff malott": "IR_OUT",
@@ -99,9 +99,9 @@
         "brett howden": "IR_OUT",
         "boone jenner": "IR_OUT",
         "jakob chychrun": "IR_OUT",
-        "nico daws": "DTD",
+        "nico daws": "IR_OUT",
+        "gabriel vilardi": "IR_OUT",
         "elias salomonsson": "DTD",
-        "tyrel bauer": "IR_OUT",
         "dylan demelo": "IR_OUT"
     },
     "injury_msg_banner": "101 blessés",
@@ -17648,7 +17648,7 @@
                     "No": 8,
                     "Joueurs": "Carlsson Leo",
                     "T": "ANA",
-                    "A": 21,
+                    "A": 22,
                     "EXP": 2,
                     "PJ": 34,
                     "Pts": 38
@@ -24601,7 +24601,7 @@
                     "No": 8,
                     "Joueurs": "Colangelo Sam",
                     "T": "ANA",
-                    "A": 24,
+                    "A": 25,
                     "EXP": 2,
                     "PJ": 25,
                     "Pts": 8
