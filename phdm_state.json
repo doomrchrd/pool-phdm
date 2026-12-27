@@ -402,7 +402,7 @@
                     "Pts": 18
                 },
                 {
-                    "No": 9,
+                    "No": 8,
                     "Joueurs": "Parayko Colton",
                     "T": "STL",
                     "A": 33,
@@ -411,7 +411,7 @@
                     "Pts": 14
                 },
                 {
-                    "No": 8,
+                    "No": 9,
                     "Joueurs": "McNabb Brayden",
                     "T": "VGK",
                     "A": 35,
@@ -421,20 +421,20 @@
                 },
                 {
                     "No": 10,
+                    "Joueurs": "Dumoulin Brian",
+                    "T": "LAK",
+                    "A": 35,
+                    "EXP": 2,
+                    "PJ": 36,
+                    "Pts": 11
+                },
+                {
+                    "No": 11,
                     "Joueurs": "Fowler Cam",
                     "T": "STL",
                     "A": 35,
                     "EXP": 2,
                     "PJ": 39,
-                    "Pts": 10
-                },
-                {
-                    "No": 11,
-                    "Joueurs": "Burns Brent",
-                    "T": "COL",
-                    "A": 41,
-                    "EXP": 0,
-                    "PJ": 36,
                     "Pts": 10
                 }
             ],
@@ -949,12 +949,12 @@
             "banc_def": [
                 {
                     "No": 1,
-                    "Joueurs": "Dumoulin Brian",
-                    "T": "LAK",
-                    "A": 35,
-                    "EXP": 2,
+                    "Joueurs": "Burns Brent",
+                    "T": "COL",
+                    "A": 41,
+                    "EXP": 0,
                     "PJ": 36,
-                    "Pts": 11
+                    "Pts": 10
                 },
                 {
                     "No": 2,
@@ -966,7 +966,7 @@
                     "Pts": 9
                 },
                 {
-                    "No": 4,
+                    "No": 3,
                     "Joueurs": "Nurse Darnell",
                     "T": "SJS",
                     "A": 31,
@@ -975,7 +975,7 @@
                     "Pts": 8
                 },
                 {
-                    "No": 5,
+                    "No": 4,
                     "Joueurs": "Kulikov Dmitry",
                     "T": "FLA",
                     "A": 36,
@@ -984,7 +984,7 @@
                     "Pts": 7
                 },
                 {
-                    "No": 3,
+                    "No": 5,
                     "Joueurs": "Hanifin Noah",
                     "T": "VGK",
                     "A": 29,
