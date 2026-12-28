@@ -387,7 +387,7 @@
                     "Pts": 24
                 },
                 {
-                    "No": 7,
+                    "No": 6,
                     "Joueurs": "Severson Damon",
                     "T": "CBJ",
                     "A": 32,
@@ -396,7 +396,7 @@
                     "Pts": 19
                 },
                 {
-                    "No": 6,
+                    "No": 7,
                     "Joueurs": "D'Astous Charle-Edouard",
                     "T": "TBL",
                     "A": 28,
@@ -424,21 +424,21 @@
                 },
                 {
                     "No": 10,
+                    "Joueurs": "Burns Brent",
+                    "T": "COL",
+                    "A": 41,
+                    "EXP": 0,
+                    "PJ": 37,
+                    "Pts": 11
+                },
+                {
+                    "No": 11,
                     "Joueurs": "Dumoulin Brian",
                     "T": "LAK",
                     "A": 35,
                     "EXP": 2,
                     "PJ": 36,
                     "Pts": 11
-                },
-                {
-                    "No": 11,
-                    "Joueurs": "Fowler Cam",
-                    "T": "STL",
-                    "A": 35,
-                    "EXP": 2,
-                    "PJ": 40,
-                    "Pts": 10
                 }
             ],
             "gard": [
@@ -952,12 +952,12 @@
             "banc_def": [
                 {
                     "No": 1,
-                    "Joueurs": "Burns Brent",
-                    "T": "COL",
-                    "A": 41,
-                    "EXP": 0,
-                    "PJ": 37,
-                    "Pts": 11
+                    "Joueurs": "Fowler Cam",
+                    "T": "STL",
+                    "A": 35,
+                    "EXP": 2,
+                    "PJ": 40,
+                    "Pts": 10
                 },
                 {
                     "No": 2,
