@@ -1,6 +1,6 @@
 {
     "schema_version": 3,
-    "last_official_update_et": "2026-12-30 09:21",
+    "last_official_update_et": "2026-12-31 08:06",
     "nhl_injuries": {
         "ville husso": "IR_OUT",
         "troy terry": "IR_OUT",
@@ -11,17 +11,17 @@
         "nikita zadorov": "IR_OUT",
         "elias lindholm": "IR_OUT",
         "josh norris": "IR_OUT",
+        "jack quinn": "IR_OUT",
         "mattias samuelsson": "IR_OUT",
-        "jason zucker": "IR_OUT",
         "noah ostlund": "IR_OUT",
         "kevin bahl": "IR_OUT",
-        "patrick kane": "IR_OUT",
+        "patrick kane": "DTD",
         "bowen byram": "IR_OUT",
         "connor bedard": "IR_OUT",
         "mackenzie blackwood": "IR_OUT",
         "trent miner": "IR_OUT",
         "dmitri voronkov": "IR_OUT",
-        "casey desmith": "IR_OUT",
+        "casey desmith": "DTD",
         "jason robertson": "IR_OUT",
         "tyler seguin": "IR_OUT",
         "mikko rantanen": "IR_OUT",
@@ -30,11 +30,12 @@
         "viktor arvidsson": "IR_OUT",
         "sam montembeault": "IR_OUT",
         "mason appleton": "IR_OUT",
-        "shakir mukhamadullin": "DTD",
+        "shakir mukhamadullin": "IR_OUT",
         "trent frederic": "IR_OUT",
         "frederik andersen": "IR_OUT",
         "zach hyman": "IR_OUT",
         "filip hallander": "IR_OUT",
+        "quinton byfield": "IR_OUT",
         "mikey anderson": "IR_OUT",
         "darcy kuemper": "IR_OUT",
         "zach bogosian": "IR_OUT",
@@ -43,10 +44,14 @@
         "dylan larkin": "IR_OUT",
         "juraj slafkovsky": "IR_OUT",
         "kaiden guhle": "IR_OUT",
+        "ross colton": "DTD",
         "mavrik bourque": "IR_OUT",
-        "anton silaev": "DTD",
-        "luke hughes": "IR_OUT",
+        "anton silaev": "IR_OUT",
+        "luke hughes": "DTD",
         "brett pesce": "IR_OUT",
+        "ryan pulock": "IR_OUT",
+        "victor eklund": "DTD",
+        "ben hutton": "DTD",
         "bo horvat": "IR_OUT",
         "mitchell chaffee": "IR_OUT",
         "anthony duclair": "IR_OUT",
@@ -62,26 +67,29 @@
         "blake lizotte": "IR_OUT",
         "owen pickering": "IR_OUT",
         "egor chinakhov": "IR_OUT",
-        "michael misa": "IR_OUT",
+        "michael misa": "DTD",
         "zack ostapchuk": "IR_OUT",
         "yaroslav askarov": "IR_OUT",
         "ryker evans": "IR_OUT",
         "berkly catton": "IR_OUT",
         "dillon dube": "IR_OUT",
-        "brandon hagel": "IR_OUT",
+        "jake guentzel": "DTD",
+        "brandon hagel": "DTD",
+        "charle edouard d astous": "DTD",
+        "nikita kucherov": "IR_OUT",
         "sam o reilly": "IR_OUT",
         "yanni gourde": "IR_OUT",
-        "charle edouard d astous": "IR_OUT",
-        "jake guentzel": "IR_OUT",
         "emil lilleberg": "IR_OUT",
         "pontus holmberg": "IR_OUT",
         "conor geekie": "IR_OUT",
+        "nick paul": "DTD",
         "marshall rifai": "IR_OUT",
         "elvis merzlikins": "IR_OUT",
         "william villeneuve": "IR_OUT",
         "michael carcone": "IR_OUT",
         "maveric lamoureux": "IR_OUT",
-        "arshdeep bains": "DTD",
+        "elias n pettersson": "DTD",
+        "arshdeep bains": "IR_OUT",
         "cole reinhardt": "IR_OUT",
         "elias pettersson": "IR_OUT",
         "jake debrusk": "IR_OUT",
@@ -89,12 +97,13 @@
         "filip chytil": "IR_OUT",
         "guillaume brisebois": "IR_OUT",
         "mackenzie maceachern": "IR_OUT",
+        "rasmus andersson": "DTD",
+        "victor olofsson": "DTD",
         "brett howden": "IR_OUT",
-        "jordan kyrou": "DTD",
         "boone jenner": "IR_OUT",
         "gabriel vilardi": "IR_OUT"
     },
-    "injury_msg_banner": "91 blessés",
+    "injury_msg_banner": "100 blessés",
     "rosters": {
         "dal": {
             "att": [
@@ -104,8 +113,8 @@
                     "T": "EDM",
                     "A": 31,
                     "EXP": 1,
-                    "PJ": 41,
-                    "Pts": 73
+                    "PJ": 42,
+                    "Pts": 74
                 },
                 {
                     "No": 2,
@@ -158,7 +167,7 @@
                     "T": "BOS",
                     "A": 30,
                     "EXP": 2,
-                    "PJ": 33,
+                    "PJ": 34,
                     "Pts": 39
                 },
                 {
@@ -167,8 +176,8 @@
                     "T": "FLA",
                     "A": 31,
                     "EXP": 1,
-                    "PJ": 39,
-                    "Pts": 37
+                    "PJ": 40,
+                    "Pts": 38
                 },
                 {
                     "No": 9,
@@ -176,7 +185,7 @@
                     "T": "VAN",
                     "A": 29,
                     "EXP": 0,
-                    "PJ": 41,
+                    "PJ": 42,
                     "Pts": 34
                 },
                 {
@@ -185,7 +194,7 @@
                     "T": "FLA",
                     "A": 31,
                     "EXP": 1,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 33
                 },
                 {
@@ -207,21 +216,21 @@
                     "Pts": 29
                 },
                 {
+                    "No": 13,
+                    "Joueurs": "Roslovic Jack",
+                    "T": "TOR",
+                    "A": 29,
+                    "EXP": 2,
+                    "PJ": 39,
+                    "Pts": 28
+                },
+                {
                     "No": 14,
                     "Joueurs": "Connelly Trevor",
                     "T": "VGK",
                     "A": 20,
                     "EXP": 2,
                     "PJ": 41,
-                    "Pts": 27
-                },
-                {
-                    "No": 13,
-                    "Joueurs": "Roslovic Jack",
-                    "T": "TOR",
-                    "A": 29,
-                    "EXP": 2,
-                    "PJ": 38,
                     "Pts": 27
                 },
                 {
@@ -257,7 +266,7 @@
                     "T": "SEA",
                     "A": 32,
                     "EXP": 0,
-                    "PJ": 37,
+                    "PJ": 38,
                     "Pts": 21
                 },
                 {
@@ -331,8 +340,8 @@
                     "T": "EDM",
                     "A": 27,
                     "EXP": 2,
-                    "PJ": 41,
-                    "Pts": 59
+                    "PJ": 42,
+                    "Pts": 61
                 },
                 {
                     "No": 2,
@@ -358,7 +367,7 @@
                     "T": "SEA",
                     "A": 32,
                     "EXP": 0,
-                    "PJ": 36,
+                    "PJ": 37,
                     "Pts": 29
                 },
                 {
@@ -367,7 +376,7 @@
                     "T": "BOS",
                     "A": 29,
                     "EXP": 0,
-                    "PJ": 33,
+                    "PJ": 34,
                     "Pts": 24
                 },
                 {
@@ -421,8 +430,8 @@
                     "T": "LAK",
                     "A": 35,
                     "EXP": 2,
-                    "PJ": 37,
-                    "Pts": 11
+                    "PJ": 38,
+                    "Pts": 12
                 }
             ],
             "gard": [
@@ -441,8 +450,8 @@
                     "T": "WSH",
                     "A": 29,
                     "EXP": 2,
-                    "PJ": 29,
-                    "Pts": 37
+                    "PJ": 30,
+                    "Pts": 39
                 },
                 {
                     "No": 2,
@@ -450,8 +459,8 @@
                     "T": "FLA",
                     "A": 36,
                     "EXP": 2,
-                    "PJ": 24,
-                    "Pts": 36
+                    "PJ": 25,
+                    "Pts": 38
                 },
                 {
                     "No": 3,
@@ -497,7 +506,7 @@
                     "T": "NYI",
                     "A": 35,
                     "EXP": 2,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 12
                 },
                 {
@@ -506,7 +515,7 @@
                     "T": "WSH",
                     "A": 24,
                     "EXP": 2,
-                    "PJ": 34,
+                    "PJ": 35,
                     "Pts": 12
                 },
                 {
@@ -524,7 +533,7 @@
                     "T": "LAK",
                     "A": 30,
                     "EXP": 2,
-                    "PJ": 20,
+                    "PJ": 21,
                     "Pts": 11
                 },
                 {
@@ -533,7 +542,7 @@
                     "T": "TOR",
                     "A": 32,
                     "EXP": 2,
-                    "PJ": 41,
+                    "PJ": 42,
                     "Pts": 8
                 },
                 {
@@ -650,7 +659,7 @@
                     "T": "NYI",
                     "A": 27,
                     "EXP": 2,
-                    "PJ": 12,
+                    "PJ": 13,
                     "Pts": 2
                 },
                 {
@@ -967,7 +976,7 @@
                     "T": "FLA",
                     "A": 36,
                     "EXP": 2,
-                    "PJ": 38,
+                    "PJ": 39,
                     "Pts": 7
                 },
                 {
@@ -994,8 +1003,8 @@
                     "T": "BOS",
                     "A": 31,
                     "EXP": 2,
-                    "PJ": 25,
-                    "Pts": 4
+                    "PJ": 26,
+                    "Pts": 5
                 },
                 {
                     "No": 8,
@@ -1007,21 +1016,21 @@
                     "Pts": 3
                 },
                 {
+                    "No": 10,
+                    "Joueurs": "Kudryavtsev Kirill",
+                    "T": "VAN",
+                    "A": 22,
+                    "EXP": 2,
+                    "PJ": 13,
+                    "Pts": 2
+                },
+                {
                     "No": 9,
                     "Joueurs": "Gudbranson Erik",
                     "T": "CBJ",
                     "A": 34,
                     "EXP": 2,
                     "PJ": 27,
-                    "Pts": 1
-                },
-                {
-                    "No": 10,
-                    "Joueurs": "Kudryavtsev Kirill",
-                    "T": "VAN",
-                    "A": 22,
-                    "EXP": 2,
-                    "PJ": 12,
                     "Pts": 1
                 },
                 {
@@ -2094,8 +2103,8 @@
                     "T": "BUF",
                     "A": 29,
                     "EXP": 2,
-                    "PJ": 39,
-                    "Pts": 45
+                    "PJ": 40,
+                    "Pts": 46
                 },
                 {
                     "No": 4,
@@ -2103,8 +2112,8 @@
                     "T": "LAK",
                     "A": 35,
                     "EXP": 1,
-                    "PJ": 33,
-                    "Pts": 45
+                    "PJ": 34,
+                    "Pts": 46
                 },
                 {
                     "No": 5,
@@ -2251,6 +2260,15 @@
                     "Pts": 22
                 },
                 {
+                    "No": 22,
+                    "Joueurs": "Tavares John",
+                    "T": "TOR",
+                    "A": 36,
+                    "EXP": 2,
+                    "PJ": 32,
+                    "Pts": 20
+                },
+                {
                     "No": 21,
                     "Joueurs": "Jenner Boone",
                     "T": "WSH",
@@ -2258,15 +2276,6 @@
                     "EXP": 0,
                     "PJ": 31,
                     "Pts": 20
-                },
-                {
-                    "No": 22,
-                    "Joueurs": "Tavares John",
-                    "T": "TOR",
-                    "A": 36,
-                    "EXP": 2,
-                    "PJ": 31,
-                    "Pts": 19
                 },
                 {
                     "No": 23,
@@ -2321,7 +2330,7 @@
                     "T": "TOR",
                     "A": 30,
                     "EXP": 1,
-                    "PJ": 41,
+                    "PJ": 42,
                     "Pts": 26
                 },
                 {
@@ -2348,8 +2357,8 @@
                     "T": "TOR",
                     "A": 32,
                     "EXP": 1,
-                    "PJ": 37,
-                    "Pts": 18
+                    "PJ": 38,
+                    "Pts": 19
                 },
                 {
                     "No": 7,
@@ -2366,7 +2375,7 @@
                     "T": "WSH",
                     "A": 28,
                     "EXP": 2,
-                    "PJ": 25,
+                    "PJ": 26,
                     "Pts": 17
                 },
                 {
@@ -2442,7 +2451,7 @@
                     "T": "EDM",
                     "A": 29,
                     "EXP": 2,
-                    "PJ": 41,
+                    "PJ": 42,
                     "Pts": 16
                 },
                 {
@@ -2469,8 +2478,8 @@
                     "T": "WSH",
                     "A": 32,
                     "EXP": 2,
-                    "PJ": 36,
-                    "Pts": 14
+                    "PJ": 37,
+                    "Pts": 15
                 },
                 {
                     "No": 5,
@@ -2487,7 +2496,7 @@
                     "T": "LAK",
                     "A": 39,
                     "EXP": 1,
-                    "PJ": 28,
+                    "PJ": 29,
                     "Pts": 12
                 },
                 {
@@ -2496,7 +2505,7 @@
                     "T": "FLA",
                     "A": 38,
                     "EXP": 1,
-                    "PJ": 17,
+                    "PJ": 18,
                     "Pts": 12
                 },
                 {
@@ -2550,7 +2559,7 @@
                     "T": "VAN",
                     "A": 24,
                     "EXP": 2,
-                    "PJ": 20,
+                    "PJ": 21,
                     "Pts": 5
                 },
                 {
@@ -2577,7 +2586,7 @@
                     "T": "NYI",
                     "A": 30,
                     "EXP": 2,
-                    "PJ": 5,
+                    "PJ": 6,
                     "Pts": 1
                 },
                 {
@@ -2984,7 +2993,7 @@
                     "T": "BOS",
                     "A": 27,
                     "EXP": 0,
-                    "PJ": 5,
+                    "PJ": 6,
                     "Pts": 0
                 },
                 {
@@ -3112,8 +3121,8 @@
                     "T": "LAK",
                     "A": 34,
                     "EXP": 1,
-                    "PJ": 17,
-                    "Pts": 15
+                    "PJ": 18,
+                    "Pts": 17
                 },
                 {
                     "No": 1,
@@ -3130,7 +3139,7 @@
                     "T": "TOR",
                     "A": 38,
                     "EXP": 1,
-                    "PJ": 20,
+                    "PJ": 21,
                     "Pts": 9
                 },
                 {
@@ -4327,7 +4336,7 @@
                     "T": "TOR",
                     "A": 21,
                     "EXP": 2,
-                    "PJ": 41,
+                    "PJ": 42,
                     "Pts": 25
                 },
                 {
@@ -4345,8 +4354,8 @@
                     "T": "TOR",
                     "A": 19,
                     "EXP": 0,
-                    "PJ": 39,
-                    "Pts": 23
+                    "PJ": 40,
+                    "Pts": 24
                 },
                 {
                     "No": 9,
@@ -4354,7 +4363,7 @@
                     "T": "BUF",
                     "A": 24,
                     "EXP": 2,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 20
                 },
                 {
@@ -4363,7 +4372,7 @@
                     "T": "SEA",
                     "A": 24,
                     "EXP": 1,
-                    "PJ": 29,
+                    "PJ": 30,
                     "Pts": 19
                 },
                 {
@@ -4372,7 +4381,7 @@
                     "T": "NYI",
                     "A": 20,
                     "EXP": 1,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 18
                 },
                 {
@@ -4399,7 +4408,7 @@
                     "T": "TOR",
                     "A": 31,
                     "EXP": 2,
-                    "PJ": 41,
+                    "PJ": 42,
                     "Pts": 13
                 },
                 {
@@ -4462,7 +4471,7 @@
                     "T": "NYI",
                     "A": 22,
                     "EXP": 2,
-                    "PJ": 8,
+                    "PJ": 9,
                     "Pts": 6
                 },
                 {
@@ -4482,7 +4491,7 @@
                     "T": "BUF",
                     "A": 24,
                     "EXP": 2,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 24
                 },
                 {
@@ -5055,8 +5064,8 @@
                     "T": "NYI",
                     "A": 32,
                     "EXP": 2,
-                    "PJ": 39,
-                    "Pts": 6
+                    "PJ": 40,
+                    "Pts": 7
                 },
                 {
                     "No": 1,
@@ -7034,8 +7043,8 @@
                     "T": "EDM",
                     "A": 29,
                     "EXP": 2,
-                    "PJ": 41,
-                    "Pts": 87
+                    "PJ": 42,
+                    "Pts": 89
                 },
                 {
                     "No": 2,
@@ -7061,8 +7070,8 @@
                     "T": "TOR",
                     "A": 29,
                     "EXP": 1,
-                    "PJ": 41,
-                    "Pts": 41
+                    "PJ": 42,
+                    "Pts": 42
                 },
                 {
                     "No": 5,
@@ -7079,7 +7088,7 @@
                     "T": "WSH",
                     "A": 21,
                     "EXP": 1,
-                    "PJ": 36,
+                    "PJ": 37,
                     "Pts": 31
                 },
                 {
@@ -7110,6 +7119,24 @@
                     "Pts": 24
                 },
                 {
+                    "No": 11,
+                    "Joueurs": "Protas Aliaksei",
+                    "T": "WSH",
+                    "A": 25,
+                    "EXP": 1,
+                    "PJ": 37,
+                    "Pts": 23
+                },
+                {
+                    "No": 12,
+                    "Joueurs": "Dubois Pierre-Luc",
+                    "T": "WSH",
+                    "A": 28,
+                    "EXP": 1,
+                    "PJ": 32,
+                    "Pts": 23
+                },
+                {
                     "No": 10,
                     "Joueurs": "McTavish Mason",
                     "T": "STL",
@@ -7119,30 +7146,12 @@
                     "Pts": 22
                 },
                 {
-                    "No": 11,
-                    "Joueurs": "Protas Aliaksei",
-                    "T": "WSH",
-                    "A": 25,
-                    "EXP": 1,
-                    "PJ": 36,
-                    "Pts": 21
-                },
-                {
-                    "No": 12,
-                    "Joueurs": "Dubois Pierre-Luc",
-                    "T": "WSH",
-                    "A": 28,
-                    "EXP": 1,
-                    "PJ": 31,
-                    "Pts": 20
-                },
-                {
                     "No": 13,
                     "Joueurs": "Kapanen Kasperi",
                     "T": "EDM",
                     "A": 30,
                     "EXP": 2,
-                    "PJ": 41,
+                    "PJ": 42,
                     "Pts": 19
                 },
                 {
@@ -7243,7 +7252,7 @@
                     "T": "SEA",
                     "A": 30,
                     "EXP": 0,
-                    "PJ": 37,
+                    "PJ": 38,
                     "Pts": 21
                 },
                 {
@@ -7261,7 +7270,7 @@
                     "T": "LAK",
                     "A": 37,
                     "EXP": 1,
-                    "PJ": 36,
+                    "PJ": 37,
                     "Pts": 14
                 },
                 {
@@ -7290,8 +7299,8 @@
                     "T": "EDM",
                     "A": 25,
                     "EXP": 2,
-                    "PJ": 24,
-                    "Pts": 40
+                    "PJ": 25,
+                    "Pts": 42
                 },
                 {
                     "No": 2,
@@ -7299,8 +7308,8 @@
                     "T": "BUF",
                     "A": 27,
                     "EXP": 2,
-                    "PJ": 21,
-                    "Pts": 28
+                    "PJ": 22,
+                    "Pts": 29
                 }
             ],
             "banc_att": [
@@ -7319,7 +7328,7 @@
                     "T": "WSH",
                     "A": 28,
                     "EXP": 2,
-                    "PJ": 24,
+                    "PJ": 25,
                     "Pts": 16
                 },
                 {
@@ -7337,7 +7346,7 @@
                     "T": "FLA",
                     "A": 22,
                     "EXP": 1,
-                    "PJ": 35,
+                    "PJ": 36,
                     "Pts": 12
                 },
                 {
@@ -7364,7 +7373,7 @@
                     "T": "FLA",
                     "A": 28,
                     "EXP": 1,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 11
                 },
                 {
@@ -7373,7 +7382,7 @@
                     "T": "LAK",
                     "A": 31,
                     "EXP": 2,
-                    "PJ": 35,
+                    "PJ": 36,
                     "Pts": 11
                 },
                 {
@@ -7400,7 +7409,7 @@
                     "T": "LAK",
                     "A": 26,
                     "EXP": 0,
-                    "PJ": 35,
+                    "PJ": 36,
                     "Pts": 9
                 },
                 {
@@ -7861,7 +7870,7 @@
                     "T": "LAK",
                     "A": 33,
                     "EXP": 2,
-                    "PJ": 37,
+                    "PJ": 38,
                     "Pts": 7
                 },
                 {
@@ -9414,8 +9423,8 @@
                     "T": "BUF",
                     "A": 21,
                     "EXP": 2,
-                    "PJ": 37,
-                    "Pts": 41
+                    "PJ": 38,
+                    "Pts": 43
                 },
                 {
                     "No": 3,
@@ -9450,7 +9459,7 @@
                     "T": "SEA",
                     "A": 24,
                     "EXP": 2,
-                    "PJ": 37,
+                    "PJ": 38,
                     "Pts": 30
                 },
                 {
@@ -9567,8 +9576,17 @@
                     "T": "WSH",
                     "A": 41,
                     "EXP": 0,
-                    "PJ": 36,
+                    "PJ": 37,
                     "Pts": 13
+                },
+                {
+                    "No": 21,
+                    "Joueurs": "O'Connor Drew",
+                    "T": "VAN",
+                    "A": 28,
+                    "EXP": 1,
+                    "PJ": 42,
+                    "Pts": 12
                 },
                 {
                     "No": 19,
@@ -9596,15 +9614,6 @@
                     "EXP": 1,
                     "PJ": 23,
                     "Pts": 12
-                },
-                {
-                    "No": 21,
-                    "Joueurs": "O'Connor Drew",
-                    "T": "VAN",
-                    "A": 28,
-                    "EXP": 1,
-                    "PJ": 41,
-                    "Pts": 11
                 }
             ],
             "def": [
@@ -9614,8 +9623,8 @@
                     "T": "NYI",
                     "A": 19,
                     "EXP": 2,
-                    "PJ": 39,
-                    "Pts": 36
+                    "PJ": 40,
+                    "Pts": 37
                 },
                 {
                     "No": 1,
@@ -9641,8 +9650,8 @@
                     "T": "LAK",
                     "A": 23,
                     "EXP": 2,
-                    "PJ": 37,
-                    "Pts": 20
+                    "PJ": 38,
+                    "Pts": 21
                 },
                 {
                     "No": 5,
@@ -9726,7 +9735,7 @@
                     "T": "SEA",
                     "A": 30,
                     "EXP": 0,
-                    "PJ": 15,
+                    "PJ": 16,
                     "Pts": 11
                 },
                 {
@@ -9735,7 +9744,7 @@
                     "T": "VAN",
                     "A": 27,
                     "EXP": 2,
-                    "PJ": 40,
+                    "PJ": 41,
                     "Pts": 10
                 },
                 {
@@ -10373,6 +10382,15 @@
                     "Pts": 15
                 },
                 {
+                    "No": 3,
+                    "Joueurs": "Merilainen Leevi",
+                    "T": "VAN",
+                    "A": 24,
+                    "EXP": 0,
+                    "PJ": 29,
+                    "Pts": 14
+                },
+                {
                     "No": 1,
                     "Joueurs": "Cossa Sebastian",
                     "T": "UTA",
@@ -10380,15 +10398,6 @@
                     "EXP": 1,
                     "PJ": 15,
                     "Pts": 14
-                },
-                {
-                    "No": 3,
-                    "Joueurs": "Merilainen Leevi",
-                    "T": "VAN",
-                    "A": 24,
-                    "EXP": 0,
-                    "PJ": 28,
-                    "Pts": 12
                 },
                 {
                     "No": 4,
@@ -12292,7 +12301,7 @@
                     "T": "BOS",
                     "A": 28,
                     "EXP": 1,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 23
                 },
                 {
@@ -12301,8 +12310,8 @@
                     "T": "VAN",
                     "A": 25,
                     "EXP": 2,
-                    "PJ": 39,
-                    "Pts": 21
+                    "PJ": 40,
+                    "Pts": 22
                 },
                 {
                     "No": 11,
@@ -12310,8 +12319,8 @@
                     "T": "VAN",
                     "A": 22,
                     "EXP": 1,
-                    "PJ": 40,
-                    "Pts": 20
+                    "PJ": 41,
+                    "Pts": 21
                 },
                 {
                     "No": 13,
@@ -12350,12 +12359,21 @@
                     "Pts": 16
                 },
                 {
+                    "No": 17,
+                    "Joueurs": "Heineman Emil",
+                    "T": "NYI",
+                    "A": 25,
+                    "EXP": 2,
+                    "PJ": 40,
+                    "Pts": 16
+                },
+                {
                     "No": 16,
                     "Joueurs": "Maccelli Matias",
                     "T": "NYI",
                     "A": 26,
                     "EXP": 2,
-                    "PJ": 30,
+                    "PJ": 31,
                     "Pts": 16
                 },
                 {
@@ -12374,15 +12392,6 @@
                     "A": 23,
                     "EXP": 0,
                     "PJ": 40,
-                    "Pts": 15
-                },
-                {
-                    "No": 17,
-                    "Joueurs": "Heineman Emil",
-                    "T": "NYI",
-                    "A": 25,
-                    "EXP": 2,
-                    "PJ": 39,
                     "Pts": 15
                 },
                 {
@@ -12409,7 +12418,7 @@
                     "T": "BOS",
                     "A": 22,
                     "EXP": 2,
-                    "PJ": 33,
+                    "PJ": 34,
                     "Pts": 14
                 }
             ],
@@ -12447,7 +12456,7 @@
                     "T": "LAK",
                     "A": 34,
                     "EXP": 2,
-                    "PJ": 24,
+                    "PJ": 25,
                     "Pts": 15
                 },
                 {
@@ -12456,7 +12465,7 @@
                     "T": "BUF",
                     "A": 23,
                     "EXP": 2,
-                    "PJ": 38,
+                    "PJ": 39,
                     "Pts": 14
                 },
                 {
@@ -12474,7 +12483,7 @@
                     "T": "FLA",
                     "A": 30,
                     "EXP": 2,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 10
                 },
                 {
@@ -12483,7 +12492,7 @@
                     "T": "TOR",
                     "A": 33,
                     "EXP": 2,
-                    "PJ": 41,
+                    "PJ": 42,
                     "Pts": 8
                 },
                 {
@@ -12532,7 +12541,7 @@
                     "T": "BOS",
                     "A": 24,
                     "EXP": 2,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 13
                 },
                 {
@@ -12559,7 +12568,7 @@
                     "T": "LAK",
                     "A": 32,
                     "EXP": 2,
-                    "PJ": 34,
+                    "PJ": 35,
                     "Pts": 8
                 },
                 {
@@ -12613,8 +12622,8 @@
                     "T": "VAN",
                     "A": 23,
                     "EXP": 0,
-                    "PJ": 17,
-                    "Pts": 5
+                    "PJ": 18,
+                    "Pts": 6
                 },
                 {
                     "No": 11,
@@ -12622,7 +12631,7 @@
                     "T": "WSH",
                     "A": 22,
                     "EXP": 1,
-                    "PJ": 13,
+                    "PJ": 14,
                     "Pts": 5
                 },
                 {
@@ -15077,8 +15086,8 @@
                     "T": "EDM",
                     "A": 25,
                     "EXP": 1,
-                    "PJ": 41,
-                    "Pts": 31
+                    "PJ": 42,
+                    "Pts": 32
                 },
                 {
                     "No": 7,
@@ -15104,7 +15113,7 @@
                     "T": "VAN",
                     "A": 22,
                     "EXP": 2,
-                    "PJ": 41,
+                    "PJ": 42,
                     "Pts": 24
                 },
                 {
@@ -15122,8 +15131,8 @@
                     "T": "NYI",
                     "A": 35,
                     "EXP": 1,
-                    "PJ": 39,
-                    "Pts": 22
+                    "PJ": 40,
+                    "Pts": 23
                 },
                 {
                     "No": 9,
@@ -15131,7 +15140,7 @@
                     "T": "BOS",
                     "A": 22,
                     "EXP": 1,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 22
                 },
                 {
@@ -15212,7 +15221,7 @@
                     "T": "LAK",
                     "A": 35,
                     "EXP": 2,
-                    "PJ": 37,
+                    "PJ": 38,
                     "Pts": 17
                 },
                 {
@@ -15221,8 +15230,8 @@
                     "T": "NSH, SEA",
                     "A": 21,
                     "EXP": 0,
-                    "PJ": 37,
-                    "Pts": 16
+                    "PJ": 38,
+                    "Pts": 17
                 },
                 {
                     "No": 20,
@@ -15241,8 +15250,8 @@
                     "T": "WSH",
                     "A": 20,
                     "EXP": 2,
-                    "PJ": 36,
-                    "Pts": 34
+                    "PJ": 37,
+                    "Pts": 35
                 },
                 {
                     "No": 2,
@@ -15286,8 +15295,8 @@
                     "T": "FLA",
                     "A": 30,
                     "EXP": 2,
-                    "PJ": 38,
-                    "Pts": 9
+                    "PJ": 39,
+                    "Pts": 10
                 },
                 {
                     "No": 7,
@@ -15315,7 +15324,7 @@
                     "T": "SEA",
                     "A": 30,
                     "EXP": 0,
-                    "PJ": 19,
+                    "PJ": 20,
                     "Pts": 14
                 },
                 {
@@ -15389,7 +15398,16 @@
                     "T": "FLA",
                     "A": 37,
                     "EXP": 2,
-                    "PJ": 37,
+                    "PJ": 38,
+                    "Pts": 13
+                },
+                {
+                    "No": 9,
+                    "Joueurs": "Armia Joel",
+                    "T": "LAK",
+                    "A": 33,
+                    "EXP": 2,
+                    "PJ": 38,
                     "Pts": 13
                 },
                 {
@@ -15402,21 +15420,12 @@
                     "Pts": 12
                 },
                 {
-                    "No": 9,
-                    "Joueurs": "Armia Joel",
-                    "T": "LAK",
-                    "A": 33,
-                    "EXP": 2,
-                    "PJ": 37,
-                    "Pts": 12
-                },
-                {
                     "No": 10,
                     "Joueurs": "McMann Bobby",
                     "T": "SEA",
                     "A": 30,
                     "EXP": 2,
-                    "PJ": 33,
+                    "PJ": 34,
                     "Pts": 12
                 },
                 {
@@ -15425,7 +15434,7 @@
                     "T": "SEA",
                     "A": 30,
                     "EXP": 2,
-                    "PJ": 33,
+                    "PJ": 34,
                     "Pts": 12
                 },
                 {
@@ -15443,7 +15452,7 @@
                     "T": "BUF",
                     "A": 20,
                     "EXP": 1,
-                    "PJ": 24,
+                    "PJ": 25,
                     "Pts": 10
                 },
                 {
@@ -15452,7 +15461,7 @@
                     "T": "NYI",
                     "A": 35,
                     "EXP": 2,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 8
                 },
                 {
@@ -15479,7 +15488,7 @@
                     "T": "LAK",
                     "A": 25,
                     "EXP": 2,
-                    "PJ": 20,
+                    "PJ": 21,
                     "Pts": 6
                 },
                 {
@@ -15510,6 +15519,15 @@
                     "Pts": 4
                 },
                 {
+                    "No": 22,
+                    "Joueurs": "Brazeau Justin",
+                    "T": "EDM, PIT",
+                    "A": 28,
+                    "EXP": 2,
+                    "PJ": 15,
+                    "Pts": 2
+                },
+                {
                     "No": 21,
                     "Joueurs": "Eklund William",
                     "T": "OTT",
@@ -15517,15 +15535,6 @@
                     "EXP": 2,
                     "PJ": 4,
                     "Pts": 2
-                },
-                {
-                    "No": 22,
-                    "Joueurs": "Brazeau Justin",
-                    "T": "EDM, PIT",
-                    "A": 28,
-                    "EXP": 2,
-                    "PJ": 14,
-                    "Pts": 1
                 },
                 {
                     "No": 23,
@@ -15908,6 +15917,15 @@
                     "Pts": 8
                 },
                 {
+                    "No": 6,
+                    "Joueurs": "Willander Tom",
+                    "T": "VAN",
+                    "A": 21,
+                    "EXP": 1,
+                    "PJ": 37,
+                    "Pts": 7
+                },
+                {
                     "No": 3,
                     "Joueurs": "Borgen Will",
                     "T": "BOS",
@@ -15915,15 +15933,6 @@
                     "EXP": 2,
                     "PJ": 33,
                     "Pts": 7
-                },
-                {
-                    "No": 6,
-                    "Joueurs": "Willander Tom",
-                    "T": "VAN",
-                    "A": 21,
-                    "EXP": 1,
-                    "PJ": 36,
-                    "Pts": 6
                 },
                 {
                     "No": 7,
@@ -15940,7 +15949,7 @@
                     "T": "SEA",
                     "A": 28,
                     "EXP": 2,
-                    "PJ": 24,
+                    "PJ": 25,
                     "Pts": 3
                 },
                 {
@@ -15958,7 +15967,7 @@
                     "T": "EDM",
                     "A": 30,
                     "EXP": 1,
-                    "PJ": 20,
+                    "PJ": 21,
                     "Pts": 1
                 },
                 {
@@ -17586,8 +17595,8 @@
                     "T": "FLA",
                     "A": 29,
                     "EXP": 2,
-                    "PJ": 37,
-                    "Pts": 47
+                    "PJ": 38,
+                    "Pts": 48
                 },
                 {
                     "No": 3,
@@ -17644,6 +17653,15 @@
                     "Pts": 41
                 },
                 {
+                    "No": 9,
+                    "Joueurs": "Tkachuk Brady",
+                    "T": "FLA",
+                    "A": 27,
+                    "EXP": 1,
+                    "PJ": 40,
+                    "Pts": 38
+                },
+                {
                     "No": 10,
                     "Joueurs": "Suzuki Nick",
                     "T": "MTL",
@@ -17651,15 +17669,6 @@
                     "EXP": 1,
                     "PJ": 35,
                     "Pts": 38
-                },
-                {
-                    "No": 9,
-                    "Joueurs": "Tkachuk Brady",
-                    "T": "FLA",
-                    "A": 27,
-                    "EXP": 1,
-                    "PJ": 39,
-                    "Pts": 37
                 },
                 {
                     "No": 12,
@@ -17676,7 +17685,7 @@
                     "T": "LAK",
                     "A": 30,
                     "EXP": 1,
-                    "PJ": 36,
+                    "PJ": 37,
                     "Pts": 36
                 },
                 {
@@ -17694,7 +17703,7 @@
                     "T": "BOS",
                     "A": 29,
                     "EXP": 2,
-                    "PJ": 38,
+                    "PJ": 39,
                     "Pts": 29
                 },
                 {
@@ -17757,8 +17766,8 @@
                     "T": "WSH",
                     "A": 20,
                     "EXP": 2,
-                    "PJ": 36,
-                    "Pts": 20
+                    "PJ": 37,
+                    "Pts": 22
                 },
                 {
                     "No": 22,
@@ -17770,6 +17779,15 @@
                     "Pts": 19
                 },
                 {
+                    "No": 24,
+                    "Joueurs": "Nugent-Hop Ryan",
+                    "T": "EDM",
+                    "A": 33,
+                    "EXP": 2,
+                    "PJ": 28,
+                    "Pts": 18
+                },
+                {
                     "No": 23,
                     "Joueurs": "Dach Kirby",
                     "T": "MTL, DET",
@@ -17777,15 +17795,6 @@
                     "EXP": 2,
                     "PJ": 39,
                     "Pts": 17
-                },
-                {
-                    "No": 24,
-                    "Joueurs": "Nugent-Hop Ryan",
-                    "T": "EDM",
-                    "A": 33,
-                    "EXP": 2,
-                    "PJ": 27,
-                    "Pts": 16
                 }
             ],
             "def": [
@@ -17795,7 +17804,7 @@
                     "T": "FLA",
                     "A": 32,
                     "EXP": 2,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 38
                 },
                 {
@@ -17867,7 +17876,7 @@
                     "T": "BOS",
                     "A": 23,
                     "EXP": 2,
-                    "PJ": 24,
+                    "PJ": 25,
                     "Pts": 10
                 }
             ],
@@ -17920,12 +17929,21 @@
                     "Pts": 16
                 },
                 {
+                    "No": 4,
+                    "Joueurs": "Barkov Aleksander",
+                    "T": "FLA",
+                    "A": 31,
+                    "EXP": 1,
+                    "PJ": 18,
+                    "Pts": 16
+                },
+                {
                     "No": 1,
                     "Joueurs": "Krebs Peyton",
                     "T": "BUF",
                     "A": 25,
                     "EXP": 0,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 15
                 },
                 {
@@ -17935,15 +17953,6 @@
                     "A": 23,
                     "EXP": 2,
                     "PJ": 30,
-                    "Pts": 15
-                },
-                {
-                    "No": 4,
-                    "Joueurs": "Barkov Aleksander",
-                    "T": "FLA",
-                    "A": 31,
-                    "EXP": 1,
-                    "PJ": 17,
                     "Pts": 15
                 },
                 {
@@ -17961,7 +17970,7 @@
                     "T": "NYI",
                     "A": 29,
                     "EXP": 1,
-                    "PJ": 21,
+                    "PJ": 22,
                     "Pts": 14
                 },
                 {
@@ -18431,7 +18440,7 @@
                     "T": "BUF, NYR",
                     "A": 25,
                     "EXP": 1,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 5
                 },
                 {
@@ -18440,8 +18449,8 @@
                     "T": "FLA",
                     "A": 30,
                     "EXP": 1,
-                    "PJ": 22,
-                    "Pts": 3
+                    "PJ": 23,
+                    "Pts": 4
                 },
                 {
                     "No": 6,
@@ -18631,7 +18640,7 @@
                     "T": "VAN",
                     "A": 31,
                     "EXP": 2,
-                    "PJ": 16,
+                    "PJ": 17,
                     "Pts": 4
                 },
                 {
@@ -18807,7 +18816,7 @@
                     "T": "BOS",
                     "A": 20,
                     "EXP": 2,
-                    "PJ": 31,
+                    "PJ": 32,
                     "Pts": 20
                 },
                 {
@@ -18825,7 +18834,7 @@
                     "T": "FLA",
                     "A": 25,
                     "EXP": 2,
-                    "PJ": 38,
+                    "PJ": 39,
                     "Pts": 19
                 },
                 {
@@ -18838,6 +18847,15 @@
                     "Pts": 18
                 },
                 {
+                    "No": 15,
+                    "Joueurs": "Karlsson Linus",
+                    "T": "VAN",
+                    "A": 27,
+                    "EXP": 2,
+                    "PJ": 42,
+                    "Pts": 17
+                },
+                {
                     "No": 11,
                     "Joueurs": "Hayton Barrett",
                     "T": "UTA",
@@ -18845,15 +18863,6 @@
                     "EXP": 0,
                     "PJ": 41,
                     "Pts": 17
-                },
-                {
-                    "No": 15,
-                    "Joueurs": "Karlsson Linus",
-                    "T": "VAN",
-                    "A": 27,
-                    "EXP": 2,
-                    "PJ": 41,
-                    "Pts": 16
                 },
                 {
                     "No": 14,
@@ -18888,6 +18897,15 @@
                     "T": "SEA",
                     "A": 23,
                     "EXP": 2,
+                    "PJ": 38,
+                    "Pts": 15
+                },
+                {
+                    "No": 18,
+                    "Joueurs": "Pageau J.G.",
+                    "T": "NYI",
+                    "A": 34,
+                    "EXP": 2,
                     "PJ": 37,
                     "Pts": 15
                 },
@@ -18899,15 +18917,6 @@
                     "EXP": 1,
                     "PJ": 35,
                     "Pts": 15
-                },
-                {
-                    "No": 18,
-                    "Joueurs": "Pageau J.G.",
-                    "T": "NYI",
-                    "A": 34,
-                    "EXP": 2,
-                    "PJ": 36,
-                    "Pts": 14
                 },
                 {
                     "No": 17,
@@ -18971,7 +18980,7 @@
                     "T": "BOS",
                     "A": 25,
                     "EXP": 2,
-                    "PJ": 38,
+                    "PJ": 39,
                     "Pts": 15
                 },
                 {
@@ -18980,7 +18989,7 @@
                     "T": "WSH",
                     "A": 31,
                     "EXP": 1,
-                    "PJ": 30,
+                    "PJ": 31,
                     "Pts": 12
                 },
                 {
@@ -19065,7 +19074,7 @@
                     "T": "SEA",
                     "A": 22,
                     "EXP": 2,
-                    "PJ": 13,
+                    "PJ": 14,
                     "Pts": 6
                 },
                 {
@@ -19074,7 +19083,7 @@
                     "T": "TOR",
                     "A": 30,
                     "EXP": 1,
-                    "PJ": 23,
+                    "PJ": 24,
                     "Pts": 4
                 },
                 {
@@ -19119,7 +19128,7 @@
                     "T": "EDM",
                     "A": 22,
                     "EXP": 1,
-                    "PJ": 5,
+                    "PJ": 6,
                     "Pts": 1
                 },
                 {
@@ -19535,7 +19544,7 @@
                     "T": "VAN",
                     "A": 22,
                     "EXP": 2,
-                    "PJ": 40,
+                    "PJ": 41,
                     "Pts": 6
                 },
                 {
@@ -19544,7 +19553,7 @@
                     "T": "WSH",
                     "A": 26,
                     "EXP": 1,
-                    "PJ": 9,
+                    "PJ": 10,
                     "Pts": 5
                 },
                 {
@@ -21442,8 +21451,8 @@
                     "T": "LAK",
                     "A": 25,
                     "EXP": 1,
-                    "PJ": 37,
-                    "Pts": 37
+                    "PJ": 38,
+                    "Pts": 39
                 },
                 {
                     "No": 3,
@@ -21460,8 +21469,8 @@
                     "T": "SEA",
                     "A": 36,
                     "EXP": 2,
-                    "PJ": 37,
-                    "Pts": 31
+                    "PJ": 38,
+                    "Pts": 32
                 },
                 {
                     "No": 8,
@@ -21487,7 +21496,7 @@
                     "T": "BOS",
                     "A": 24,
                     "EXP": 0,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 30
                 },
                 {
@@ -21496,7 +21505,7 @@
                     "T": "NYI",
                     "A": 25,
                     "EXP": 0,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 26
                 },
                 {
@@ -21505,7 +21514,7 @@
                     "T": "SEA",
                     "A": 25,
                     "EXP": 2,
-                    "PJ": 37,
+                    "PJ": 38,
                     "Pts": 26
                 },
                 {
@@ -21541,7 +21550,7 @@
                     "T": "SEA",
                     "A": 33,
                     "EXP": 2,
-                    "PJ": 37,
+                    "PJ": 38,
                     "Pts": 18
                 },
                 {
@@ -21595,8 +21604,8 @@
                     "T": "BUF",
                     "A": 22,
                     "EXP": 1,
-                    "PJ": 29,
-                    "Pts": 13
+                    "PJ": 30,
+                    "Pts": 14
                 },
                 {
                     "No": 22,
@@ -21660,7 +21669,7 @@
                     "T": "VAN",
                     "A": 29,
                     "EXP": 1,
-                    "PJ": 41,
+                    "PJ": 42,
                     "Pts": 24
                 },
                 {
@@ -21687,7 +21696,7 @@
                     "T": "FLA",
                     "A": 30,
                     "EXP": 2,
-                    "PJ": 37,
+                    "PJ": 38,
                     "Pts": 15
                 },
                 {
@@ -21758,21 +21767,21 @@
             ],
             "banc_att": [
                 {
-                    "No": 3,
-                    "Joueurs": "Beauvillier Anthony",
-                    "T": "WSH",
-                    "A": 29,
-                    "EXP": 0,
-                    "PJ": 35,
-                    "Pts": 11
-                },
-                {
                     "No": 1,
                     "Joueurs": "Dach Colton",
                     "T": "EDM",
                     "A": 23,
                     "EXP": 2,
-                    "PJ": 34,
+                    "PJ": 35,
+                    "Pts": 12
+                },
+                {
+                    "No": 3,
+                    "Joueurs": "Beauvillier Anthony",
+                    "T": "WSH",
+                    "A": 29,
+                    "EXP": 0,
+                    "PJ": 36,
                     "Pts": 11
                 },
                 {
@@ -21790,7 +21799,7 @@
                     "T": "BUF",
                     "A": 34,
                     "EXP": 2,
-                    "PJ": 26,
+                    "PJ": 27,
                     "Pts": 9
                 },
                 {
@@ -22161,8 +22170,8 @@
                     "T": "WSH",
                     "A": 27,
                     "EXP": 0,
-                    "PJ": 36,
-                    "Pts": 9
+                    "PJ": 37,
+                    "Pts": 10
                 },
                 {
                     "No": 2,
@@ -22179,7 +22188,7 @@
                     "T": "TOR",
                     "A": 35,
                     "EXP": 2,
-                    "PJ": 36,
+                    "PJ": 37,
                     "Pts": 4
                 },
                 {
@@ -22188,7 +22197,7 @@
                     "T": "BUF",
                     "A": 28,
                     "EXP": 2,
-                    "PJ": 24,
+                    "PJ": 25,
                     "Pts": 4
                 },
                 {
@@ -24245,7 +24254,7 @@
                     "T": "BOS",
                     "A": 28,
                     "EXP": 1,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 34
                 },
                 {
@@ -24263,7 +24272,7 @@
                     "T": "TOR",
                     "A": 30,
                     "EXP": 1,
-                    "PJ": 41,
+                    "PJ": 42,
                     "Pts": 33
                 },
                 {
@@ -24299,7 +24308,7 @@
                     "T": "WSH",
                     "A": 29,
                     "EXP": 1,
-                    "PJ": 36,
+                    "PJ": 37,
                     "Pts": 30
                 },
                 {
@@ -24308,8 +24317,8 @@
                     "T": "WSH",
                     "A": 30,
                     "EXP": 0,
-                    "PJ": 36,
-                    "Pts": 29
+                    "PJ": 37,
+                    "Pts": 30
                 },
                 {
                     "No": 12,
@@ -24330,20 +24339,20 @@
                     "Pts": 28
                 },
                 {
-                    "No": 13,
-                    "Joueurs": "Vilardi Gabriel",
-                    "T": "WPG",
-                    "A": 27,
-                    "EXP": 2,
-                    "PJ": 39,
-                    "Pts": 27
-                },
-                {
                     "No": 14,
                     "Joueurs": "Bennett Sam",
                     "T": "FLA",
                     "A": 30,
                     "EXP": 1,
+                    "PJ": 40,
+                    "Pts": 27
+                },
+                {
+                    "No": 13,
+                    "Joueurs": "Vilardi Gabriel",
+                    "T": "WPG",
+                    "A": 27,
+                    "EXP": 2,
                     "PJ": 39,
                     "Pts": 27
                 },
@@ -24398,8 +24407,8 @@
                     "T": "TOR",
                     "A": 26,
                     "EXP": 2,
-                    "PJ": 29,
-                    "Pts": 20
+                    "PJ": 30,
+                    "Pts": 21
                 },
                 {
                     "No": 22,
@@ -24418,8 +24427,8 @@
                     "T": "BUF",
                     "A": 26,
                     "EXP": 1,
-                    "PJ": 36,
-                    "Pts": 34
+                    "PJ": 37,
+                    "Pts": 35
                 },
                 {
                     "No": 2,
@@ -24454,7 +24463,7 @@
                     "T": "EDM",
                     "A": 36,
                     "EXP": 1,
-                    "PJ": 39,
+                    "PJ": 40,
                     "Pts": 18
                 },
                 {
@@ -24501,7 +24510,7 @@
                     "T": "NYI",
                     "A": 31,
                     "EXP": 2,
-                    "PJ": 26,
+                    "PJ": 27,
                     "Pts": 32
                 },
                 {
@@ -24566,7 +24575,7 @@
                     "T": "TOR",
                     "A": 33,
                     "EXP": 2,
-                    "PJ": 34,
+                    "PJ": 35,
                     "Pts": 11
                 },
                 {
@@ -24584,8 +24593,8 @@
                     "T": "BOS",
                     "A": 29,
                     "EXP": 1,
-                    "PJ": 38,
-                    "Pts": 8
+                    "PJ": 39,
+                    "Pts": 9
                 },
                 {
                     "No": 8,
@@ -25081,8 +25090,8 @@
                     "T": "EDM",
                     "A": 29,
                     "EXP": 0,
-                    "PJ": 41,
-                    "Pts": 10
+                    "PJ": 42,
+                    "Pts": 11
                 },
                 {
                     "No": 5,
@@ -25135,7 +25144,7 @@
                     "T": "SEA",
                     "A": 34,
                     "EXP": 1,
-                    "PJ": 37,
+                    "PJ": 38,
                     "Pts": 5
                 },
                 {
@@ -25153,7 +25162,7 @@
                     "T": "NYI",
                     "A": 32,
                     "EXP": 1,
-                    "PJ": 17,
+                    "PJ": 18,
                     "Pts": 4
                 },
                 {
