@@ -516,8 +516,8 @@ Philadelphia Flyers	Partant	DEF	Kulak Brett	COL	32	2
 Philadelphia Flyers	Partant	DEF	Parekh Zayne	CGY	21	1
 Philadelphia Flyers	Partant	DEF	Willander Tom	VAN	22	1
 Philadelphia Flyers	Partant	GARD	Daccord Joel	SEA	30	0
+Philadelphia Flyers	Partant	GARD	Annunen Justus	NSH	26	0
 Philadelphia Flyers	Partant	GARD	Fowler Jacob	MTL	22	2
-Philadelphia Flyers	Partant	GARD	Skinner Stuart	WIN	28	0
 Philadelphia Flyers	Banc	ATT	Armia Joel	LA	32	2
 Philadelphia Flyers	Banc	ATT	Avramov Fyodor	CAR	20	2
 Philadelphia Flyers	Banc	ATT	Battaglia Jacob	NYR	20	0
@@ -604,6 +604,7 @@ Philadelphia Flyers	Banc	DEF	Walman Jake	EDM	30	1
 Philadelphia Flyers	Banc	GARD	Black Cooper	FLA	25	0
 Philadelphia Flyers	Banc	GARD	Blomqvist Joel	PIT	25	2
 Philadelphia Flyers	Banc	GARD	Cooley Devin	CGY	28	2
+Philadelphia Flyers	Banc	GARD	Psohlavec Martin	PHI	18	0
 Philadelphia Flyers	Banc	GARD	Demko Thatcher	VAN	31	2
 Philadelphia Flyers	Banc	GARD	Gardner Evan	CLB	21	2
 Philadelphia Flyers	Banc	GARD	Goos Mans	DAL	19	2
@@ -672,6 +673,7 @@ Buffalo Sabres	Banc	ATT	Hillstrom Gustav	NJ	19	2
 Buffalo Sabres	Banc	ATT	Horcoff William	PIT	20	0
 Buffalo Sabres	Banc	ATT	Howard Isaac	EDM	22	2
 Buffalo Sabres	Banc	ATT	Isayev Dmitri	OTT	19	2
+Buffalo Sabres	Banc	ATT	Robertson Nick	PIT	25	2
 Buffalo Sabres	Banc	ATT	Katzin Lev		19	2
 Buffalo Sabres	Banc	ATT	Kerins Rory	CGY	24	2
 Buffalo Sabres	Banc	ATT	Klimovich Danila	PHI	24	2
@@ -1220,9 +1222,10 @@ St-Louis Blues	Banc	DEF	Salin Otto	LA	22	2
 St-Louis Blues	Banc	DEF	Schairer Luke	STL	19	0
 St-Louis Blues	Banc	DEF	Tremblay Louis Alex		19	2
 St-Louis Blues	Banc	DEF	Vanriemsdyk Trevor	PIT	35	2
-St-Louis Blues	Banc	DEF	Zub Artyom	OTT	31	0
+St-Louis Blues	Banc	DEF	Zub Artem	OTT	31	0
 St-Louis Blues	Banc	GARD	Alnefelt Hugo	TPB	25	2
 St-Louis Blues	Banc	GARD	Annunen Justus	NSH	26	0
+St-Louis Blues	Banc	GARD	Skinner Stuart	WIN	28	0
 St-Louis Blues	Banc	GARD	Brennan Tyler		23	2
 St-Louis Blues	Banc	GARD	Brossoit Laurent	ANA	33	2
 St-Louis Blues	Banc	GARD	Comrie Eric	SJ	31	2
@@ -1233,7 +1236,6 @@ St-Louis Blues	Banc	GARD	Kraus Jayden		20	2
 St-Louis Blues	Banc	GARD	Murray Matthew	NSH	26	2
 St-Louis Blues	Banc	GARD	Plumins Patriks	TOR	19	0
 St-Louis Blues	Banc	GARD	Poirier Rémi	WSH	25	0
-St-Louis Blues	Banc	GARD	Psohlavec Martin	PHI	18	0
 St-Louis Blues	Banc	GARD	Sorqvist Isak		19	2
 Dallas Stars	Partant	ATT	Anderson Josh	MTL	32	2
 Dallas Stars	Partant	ATT	Connor Kyle	WIN	30	0
@@ -1254,7 +1256,7 @@ Dallas Stars	Partant	ATT	Batherson Drake	OTT	28	2
 Dallas Stars	Partant	ATT	Nichushkin Valeri	CLB	31	2
 Dallas Stars	Partant	ATT	Pastrnak David	BOS	30	2
 Dallas Stars	Partant	ATT	Reinhart Sam	FLA	31	1
-Dallas Stars	Partant	ATT	Robertson Nick	PIT	25	2
+Dallas Stars	Partant	ATT	Fiala Kevin	LA	31	2
 Dallas Stars	Partant	ATT	Scheifele Mark	WIN	33	0
 Dallas Stars	Partant	ATT	Schwartz Jaden	COL	34	0
 Dallas Stars	Partant	ATT	Stephenson Chandler	SEA	32	0
@@ -1286,7 +1288,6 @@ Dallas Stars	Banc	ATT	Dean Zachary	STL	24	0
 Dallas Stars	Banc	ATT	Donato Ryan	CHI	30	2
 Dallas Stars	Banc	ATT	Eriksen Mikkel	NYR	19	2
 Dallas Stars	Banc	ATT	Fasching Hudson		31	2
-Dallas Stars	Banc	ATT	Fiala Kevin	LA	31	2
 Dallas Stars	Banc	ATT	Fisher James	CLB	22	2
 Dallas Stars	Banc	ATT	Gaudette Adam	SJ	31	2
 Dallas Stars	Banc	ATT	Greig Ridly	OTT	24	2
