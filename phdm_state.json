@@ -49,7 +49,6 @@
         "anthony mantha": "IR_OUT",
         "anton silaev": "IR_OUT",
         "brett pesce": "IR_OUT",
-        "mitchell chaffee": "DTD",
         "scott mayfield": "DTD",
         "ryan pulock": "IR_OUT",
         "ben hutton": "IR_OUT",
@@ -103,7 +102,7 @@
         "boone jenner": "IR_OUT",
         "gabriel vilardi": "IR_OUT"
     },
-    "injury_msg_banner": "100 blessés",
+    "injury_msg_banner": "99 blessés",
     "rosters": {
         "dal": {
             "att": [
