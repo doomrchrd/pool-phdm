@@ -15320,20 +15320,20 @@
                 },
                 {
                     "No": 2,
+                    "Joueurs": "Annunen Justus",
+                    "T": "NSH",
+                    "A": 26,
+                    "EXP": 0,
+                    "PJ": 13,
+                    "Pts": 16
+                },
+                {
+                    "No": 3,
                     "Joueurs": "Daccord Joey",
                     "T": "SEA",
                     "A": 30,
                     "EXP": 0,
                     "PJ": 20,
-                    "Pts": 14
-                },
-                {
-                    "No": 3,
-                    "Joueurs": "Cooley Devin",
-                    "T": "CGY",
-                    "A": 29,
-                    "EXP": 2,
-                    "PJ": 17,
                     "Pts": 14
                 }
             ],
@@ -16091,12 +16091,12 @@
             "banc_gard": [
                 {
                     "No": 1,
-                    "Joueurs": "Annunen Justus",
-                    "T": "NSH",
-                    "A": 26,
-                    "EXP": 0,
-                    "PJ": 13,
-                    "Pts": 16
+                    "Joueurs": "Cooley Devin",
+                    "T": "CGY",
+                    "A": 29,
+                    "EXP": 2,
+                    "PJ": 17,
+                    "Pts": 14
                 },
                 {
                     "No": 2,
